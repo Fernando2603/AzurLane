@@ -1,3 +1,11 @@
+## Patch 5.1.9
+<details>
+  <summary>12 December 2026</summary>
+
+  - prepare required painting dependencies from AzurLaneOBB with sparse checkout before extraction
+  - use raw GitHub content for OBB fallback downloads to avoid REST API rate limits
+</details>
+
 ## Patch 5.1.8
 <details>
   <summary>26 June 2026</summary>

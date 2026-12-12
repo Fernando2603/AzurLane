@@ -11295,7 +11295,17 @@
     "unlock": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/202040/unlock.ogg",
     "upgrade": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/202040/upgrade.ogg",
     "win_mvp": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/202040/win_mvp.ogg",
-    "gift_prefer": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/202040/gift_prefer.ogg"
+    "gift_prefer": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/202040/gift_prefer.ogg",
+    "detail_ex": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/202040/detail_ex.ogg",
+    "feeling5_ex": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/202040/feeling5_ex.ogg",
+    "headtouch_ex": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/202040/headtouch_ex.ogg",
+    "home_ex": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/202040/home_ex.ogg",
+    "login_ex": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/202040/login_ex.ogg",
+    "main4_ex": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/202040/main4_ex.ogg",
+    "main5_ex": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/202040/main5_ex.ogg",
+    "main6_ex": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/202040/main6_ex.ogg",
+    "touch_ex": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/202040/touch_ex.ogg",
+    "touch2_ex": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/202040/touch2_ex.ogg"
   },
   "202041": {
     "detail": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/202041/detail.ogg",
@@ -11308,6 +11318,19 @@
     "touch": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/202041/touch.ogg",
     "touch2": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/202041/touch2.ogg",
     "unlock": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/202041/unlock.ogg"
+  },
+  "202042": {
+    "detail": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/202042/detail.ogg",
+    "feeling5": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/202042/feeling5.ogg",
+    "headtouch": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/202042/headtouch.ogg",
+    "home": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/202042/home.ogg",
+    "login": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/202042/login.ogg",
+    "main1": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/202042/main1.ogg",
+    "main2": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/202042/main2.ogg",
+    "main3": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/202042/main3.ogg",
+    "touch": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/202042/touch.ogg",
+    "touch2": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/202042/touch2.ogg",
+    "unlock": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/202042/unlock.ogg"
   },
   "202070": {
     "battle": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/202070/battle.ogg",
@@ -18441,6 +18464,19 @@
     "touch": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/301295/touch.ogg",
     "touch2": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/301295/touch2.ogg",
     "unlock": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/301295/unlock.ogg"
+  },
+  "301296": {
+    "detail": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/301296/detail.ogg",
+    "feeling5": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/301296/feeling5.ogg",
+    "headtouch": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/301296/headtouch.ogg",
+    "home": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/301296/home.ogg",
+    "login": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/301296/login.ogg",
+    "main1": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/301296/main1.ogg",
+    "main2": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/301296/main2.ogg",
+    "main3": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/301296/main3.ogg",
+    "touch": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/301296/touch.ogg",
+    "touch2": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/301296/touch2.ogg",
+    "unlock": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/301296/unlock.ogg"
   },
   "301300": {
     "battle": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/301300/battle.ogg",
@@ -42100,6 +42136,7 @@
   "900562": {},
   "900563": {},
   "900564": {},
+  "900565": {},
   "1101010": {
     "battle": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/1101010/battle.ogg",
     "couple_encourage1": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/1101010/couple_encourage1.ogg",
@@ -43915,6 +43952,36 @@
     "upgrade": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/9701140/upgrade.ogg",
     "win_mvp": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/9701140/win_mvp.ogg",
     "gift_prefer": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/9701140/gift_prefer.ogg"
+  },
+  "9701150": {
+    "battle": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/9701150/battle.ogg",
+    "detail": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/9701150/detail.ogg",
+    "expedition": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/9701150/expedition.ogg",
+    "feeling1": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/9701150/feeling1.ogg",
+    "feeling2": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/9701150/feeling2.ogg",
+    "feeling3": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/9701150/feeling3.ogg",
+    "feeling4": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/9701150/feeling4.ogg",
+    "feeling5": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/9701150/feeling5.ogg",
+    "headtouch": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/9701150/headtouch.ogg",
+    "home": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/9701150/home.ogg",
+    "hp_warning": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/9701150/hp_warning.ogg",
+    "login": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/9701150/login.ogg",
+    "lose": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/9701150/lose.ogg",
+    "mail": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/9701150/mail.ogg",
+    "main1": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/9701150/main1.ogg",
+    "main2": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/9701150/main2.ogg",
+    "main3": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/9701150/main3.ogg",
+    "mission": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/9701150/mission.ogg",
+    "mission_complete": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/9701150/mission_complete.ogg",
+    "profile": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/9701150/profile.ogg",
+    "propose": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/9701150/propose.ogg",
+    "skill": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/9701150/skill.ogg",
+    "touch": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/9701150/touch.ogg",
+    "touch2": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/9701150/touch2.ogg",
+    "unlock": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/9701150/unlock.ogg",
+    "upgrade": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/9701150/upgrade.ogg",
+    "win_mvp": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/9701150/win_mvp.ogg",
+    "gift_prefer": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/9701150/gift_prefer.ogg"
   },
   "9702010": {
     "battle": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/9702010/battle.ogg",

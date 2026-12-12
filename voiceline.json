@@ -43539,6 +43539,46 @@
     "gift_prefer": {
       "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/202040/gift_prefer.ogg",
       "line": "Are you sure I'm deserving of a present like this?"
+    },
+    "detail_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/202040/detail_ex.ogg",
+      "line": "I have faith that you would never abandon me... That's why I will always give you my eternal love and wholehearted service!"
+    },
+    "feeling5_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/202040/feeling5_ex.ogg",
+      "line": "Master, could you tell me that you love me again? Ah, I could never tire of hearing those words... I love you, Master, more than any words could say. I will always, always... be your most loyal maid!"
+    },
+    "headtouch_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/202040/headtouch_ex.ogg",
+      "line": "Ah... M-Master, could you keep doing that for a little longer?"
+    },
+    "home_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/202040/home_ex.ogg",
+      "line": "I noticed that you smiled as soon as you saw me. Did something good happen to you today? Huh? I-it was my coming to greet you? Ahh...! *blush*"
+    },
+    "login_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/202040/login_ex.ogg",
+      "line": "Welcome home, Master. Yes, I'm doing quite well today! Ah... It brings me such joy to know that you care! I'm ready to serve you with all my energy today! Please, ask for anything!"
+    },
+    "main4_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/202040/main4_ex.ogg",
+      "line": "If you're tired, please lean on me. I'm willing to hold you any time!"
+    },
+    "main5_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/202040/main5_ex.ogg",
+      "line": "Dinner, a bath, a massage, and then... No matter the aspect, I must serve you to your satisfaction."
+    },
+    "main6_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/202040/main6_ex.ogg",
+      "line": "My reason for being is to serve you wholeheartedly, Master. So please... Leave everything to me!"
+    },
+    "touch_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/202040/touch_ex.ogg",
+      "line": "You've praised me again... Thank you! I will endeavour even more, Master!"
+    },
+    "touch2_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/202040/touch2_ex.ogg",
+      "line": "M-Master, it is my honour to have your favour... Let me make you a cup of tea, and then, we'll have all the time we want..."
     }
   },
   "202041": {
@@ -43581,6 +43621,52 @@
     "unlock": {
       "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/202041/unlock.ogg",
       "line": "It is so audacious for a lowly maid to dress herself in such finery and stand at her master's side... Still, I will go to my master and... M-M-Master...?!"
+    }
+  },
+  "202042": {
+    "detail": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/202042/detail.ogg",
+      "line": "Is this outfit... to your liking? Of course... No matter how I am dressed, I will always be your most faithful maid, Master!"
+    },
+    "feeling5": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/202042/feeling5.ogg",
+      "line": "I feel your love and affection, Master! I want to be by your side forever... and never miss a moment."
+    },
+    "headtouch": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/202042/headtouch.ogg",
+      "line": "M-Master, what do you think of my halo? Do you like it? I-I'll gladly take it off and give it to you! Please, take it!"
+    },
+    "home": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/202042/home.ogg",
+      "line": "Welcome home, Master. I missed you more than you can imagine. *sniffle*... I know you'd never break a promise, but I can't help but worry."
+    },
+    "login": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/202042/login.ogg",
+      "line": "May my beloved Master be forever blessed with happiness... Ah. Did you hear my prayer? I-if it doesn't trouble you, I like to pray for you every day..."
+    },
+    "main1": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/202042/main1.ogg",
+      "line": "Master, would you like to pray with me? It calms the heart and helps you think."
+    },
+    "main2": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/202042/main2.ogg",
+      "line": "Come to think of it, I am an angel now... Master, if you hug me, you might get an angelic blessing... A-a little tighter, perhaps? Don't let go..."
+    },
+    "main3": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/202042/main3.ogg",
+      "line": "When you're having a rough time, please confide in me. I want to share your burdens."
+    },
+    "touch": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/202042/touch.ogg",
+      "line": "Are my prayers helping you, Master?"
+    },
+    "touch2": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/202042/touch2.ogg",
+      "line": "Master...? N-now? Okay... I am always happy to accept everything you have to give me."
+    },
+    "unlock": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/202042/unlock.ogg",
+      "line": "May your path through the forest be safe and unobstructed, so that you may reach my side unharmed... Oh, Master? I was just saying a prayer for you, and you really appeared... It's as if you came to grant my prayer."
     }
   },
   "202070": {
@@ -71333,6 +71419,52 @@
     "unlock": {
       "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/301295/unlock.ogg",
       "line": "So I need only lie down and stay still in order to win? Alright... Then allow me to demonstrate my persistence to you!"
+    }
+  },
+  "301296": {
+    "detail": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/301296/detail.ogg",
+      "line": "How did I know you'd wind up here? It's because I can sense you the second you hear my voice! I think it's called telepathy... or maybe it's because, as lovers, our hearts are perfectly in sync!"
+    },
+    "feeling5": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/301296/feeling5.ogg",
+      "line": "Dearest... I was actually scared that my call might not reach you, or that you wouldn't notice it... but I'm not worried about that anymore! I just know we would have met with or without love's arrow, and we're destined to become the world's happiest couple!"
+    },
+    "headtouch": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/301296/headtouch.ogg",
+      "line": "Hmph, you shouldn't touch an angel's hair without permission. But then, you're my lover so... you can touch it as much as you want!"
+    },
+    "home": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/301296/home.ogg",
+      "line": "Welcome back, dearest. Let's spend the free time we've got like lovers should! Hmm... for example, why don't you lay your head on my lap?"
+    },
+    "login": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/301296/login.ogg",
+      "line": "Commander, did you know that you heard my call because you were shot by love's arrow? What I'm saying is... can I call you my dearest from now on?!"
+    },
+    "main1": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/301296/main1.ogg",
+      "line": "It feels so wonderful to bathe in that lake over there. Why not try it for yourself, dearest? Hm? You're embarrassed to get changed? W-we're lovers, so you don't have to worry about such a thing!"
+    },
+    "main2": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/301296/main2.ogg",
+      "line": " Hmph! I am the angel of love! The Angel of Love! Not the angel of bunnies! Don't get that wrong, dearest!"
+    },
+    "main3": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/301296/main3.ogg",
+      "line": "Why I set this place up like this? W-well, um, you can feel the romance, and... I-it doesn't matter, okay?!"
+    },
+    "touch": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/301296/touch.ogg",
+      "line": "Would you braid my hair for me? Hm? It already looks pretty this way? If you say so, hehe~"
+    },
+    "touch2": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/301296/touch2.ogg",
+      "line": "C-couples do this, right? Ah... Dearest..."
+    },
+    "unlock": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/301296/unlock.ogg",
+      "line": "I've been waiting for you, Commander. This secret space was created by the Angel of Love: a special domain reserved for lovers. You being here means only one thing... Your heart already belongs to me! Hehehe..."
     }
   },
   "301300": {
@@ -171113,6 +171245,7 @@
   "900562": {},
   "900563": {},
   "900564": {},
+  "900565": {},
   "1101010": {
     "battle": {
       "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/1101010/battle.ogg",
@@ -178197,6 +178330,120 @@
     "gift_prefer": {
       "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/9701140/gift_prefer.ogg",
       "line": "This is a wonderful gift. Thank you so much, Commander."
+    }
+  },
+  "9701150": {
+    "battle": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/9701150/battle.ogg",
+      "line": "I was hoping to immerse myself in books for a while longer..."
+    },
+    "detail": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/9701150/detail.ogg",
+      "line": "The moon murmurs on high, and the stars weave their words into the night. When words converge, classics are born. Tell me, what stories will you leave for a future unknowable?"
+    },
+    "expedition": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/9701150/expedition.ogg",
+      "line": "If the commission fleet is back, then does that mean they have the books I asked for? Commander, we'd better go get them!"
+    },
+    "feeling1": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/9701150/feeling1.ogg",
+      "line": "Quiet in the library please, Commander."
+    },
+    "feeling2": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/9701150/feeling2.ogg",
+      "line": "Books contain knowledge, wisdom, endless mysteries, and countless lifetimes. I love reading, and I hope you do as well."
+    },
+    "feeling3": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/9701150/feeling3.ogg",
+      "line": "You're awfully interested in me. But unfortunately, the librarian isn't for loan. If you can charm me a little more, however... maybe I can make an exception for you. Heehee!"
+    },
+    "feeling4": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/9701150/feeling4.ogg",
+      "line": "I found a book titled \"How to Communicate With Librarians.\" If you can really grasp the concepts of it, you'll find that there are countless benefits. If not... well, even I don't know what could happen. Heehee!"
+    },
+    "feeling5": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/9701150/feeling5.ogg",
+      "line": "My library has a zone called the Forbidden Section. Its secrets remain under lock and key, and only those with the key can unseal them... Heh. On that note, here's your key, Commander."
+    },
+    "headtouch": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/9701150/headtouch.ogg",
+      "line": "Heehee. Can you bear the responsibility of this crown, Commander?"
+    },
+    "home": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/9701150/home.ogg",
+      "line": "Back after another tiring sortie? I picked out a few relaxing books for you... Heehee, I thought you might choose that one."
+    },
+    "hp_warning": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/9701150/hp_warning.ogg",
+      "line": "Can't you let me finish reading first?"
+    },
+    "login": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/9701150/login.ogg",
+      "line": "Well, you're as impatient as ever. What silly question brings you here today? Or... did you just want to see me?"
+    },
+    "lose": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/9701150/lose.ogg",
+      "line": "Ack... My books! NOW I'm mad! You won't get away with that again!"
+    },
+    "mail": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/9701150/mail.ogg",
+      "line": "Allow me to get a good look at all of the secrets written in your mail."
+    },
+    "main1": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/9701150/main1.ogg",
+      "line": "This place is nice. Such peace and quiet... How long has it been since I got to read in peace?"
+    },
+    "main2": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/9701150/main2.ogg",
+      "line": "The tea in your office is top-notch, but the books on your shelf... Well, let's just say that less reading isn't always a bad thing."
+    },
+    "main3": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/9701150/main3.ogg",
+      "line": "Hmm? It looks like you're being held back by something again. I just so happen to have two books here that can help solve your problem... Go on and pick one."
+    },
+    "mission": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/9701150/mission.ogg",
+      "line": "I have a magic book that can complete all of your tasks instantly. Want it? Heheh... As if that would really exist. Back to work, Commander."
+    },
+    "mission_complete": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/9701150/mission_complete.ogg",
+      "line": "Were you so focused on reading that you forgot about your rewards? That's fine. More for me!"
+    },
+    "profile": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/9701150/profile.ogg",
+      "line": "I am Le Terrible META, a librarian under the Order of the Black Sun. In total, I oversee approximately... 9,000,666 books. Ask me any of the questions burning in your heart. As for whether I answer... well, that will depend on my mood!"
+    },
+    "propose": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/9701150/propose.ogg",
+      "line": "You unlocked the door without hesitation, traversed a sea of books without nary a second look, and came straight to me... You came faster than I expected – not that I mind decisive people. So, my beloved Commander, what are you searching for today?"
+    },
+    "skill": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/9701150/skill.ogg",
+      "line": "Search complete... I'll use this volume to deal with you!"
+    },
+    "touch": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/9701150/touch.ogg",
+      "line": "Have you found the answer you were looking for in me? Heehee... I look forward to seeing how you'll use it."
+    },
+    "touch2": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/9701150/touch2.ogg",
+      "line": "How should I take advantage of this? Heehee..."
+    },
+    "unlock": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/9701150/unlock.ogg",
+      "line": "Yes, Commander, I know you well. I am Le Terrible META, and I have been waiting for you. Are you surprised? Heheh, the thirst for knowledge burning in your eyes is just beautiful."
+    },
+    "upgrade": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/9701150/upgrade.ogg",
+      "line": "Becoming stronger through reading is a wonderful feeling."
+    },
+    "win_mvp": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/9701150/win_mvp.ogg",
+      "line": "A textbook victory, if I've ever seen one."
+    },
+    "gift_prefer": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/9701150/gift_prefer.ogg",
+      "line": "Is this meant to be a bribe? Well, I quite like it. Heheh."
     }
   },
   "9702010": {

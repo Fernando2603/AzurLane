@@ -5027,7 +5027,7 @@
     "id": 15350,
     "type": 3,
     "name": "Strong-Willed Support",
-    "desc": "",
+    "desc": "Strong-Willed Support",
     "icon": null,
     "max_level": 10
   },
@@ -16939,7 +16939,7 @@
     "id": 109250,
     "type": 1,
     "name": "Reisalin Stout",
-    "desc": "",
+    "desc": "Reisalin Stout",
     "icon": null,
     "max_level": 1
   },
@@ -21495,6 +21495,54 @@
     "icon": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/skill/802330.png",
     "max_level": 1
   },
+  "802340": {
+    "id": 802340,
+    "type": 1,
+    "name": "Super Combat Amplifier",
+    "desc": "At the start of battle, increases this ship's FP and TRP by 5.0% (15.0%). Every 20s: 70.0% chance to fire a Lv.1 (Lv.10) special barrage, restoring 1.0% (5.0%) of this ship's Max HP (DMG is based on the skill's level; healing effect can only activate up to twice per battle); increases this ship's DMG dealt to enemies hit by this special barrage by 5.0% (15.0%).",
+    "icon": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/skill/802340.png",
+    "max_level": 10
+  },
+  "802350": {
+    "id": 802350,
+    "type": 2,
+    "name": "Once a Genius Mechanic, Always a Genius Mechanic",
+    "desc": "Every 15s: 15.0% (30.0%) chance to deploy a smokescreen for 5s, increasing the Evasion Rate of ships inside by 20.0% (40.0%) (does not stack with other smokescreen effects; the greatest effect takes precedence). When this ship is NOT inside a smokescreen: increases this ship's EVA by 5.0% (15.0%).",
+    "icon": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/skill/802350.png",
+    "max_level": 10
+  },
+  "802361": {
+    "id": 802361,
+    "type": 3,
+    "name": "Flickering Light - Soobrazitelny I",
+    "desc": "Every 15 times this ship fires her Main Guns: fires a special barrage.",
+    "icon": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/skill/802360.png",
+    "max_level": 1
+  },
+  "802362": {
+    "id": 802362,
+    "type": 3,
+    "name": "Flickering Light - Soobrazitelny II",
+    "desc": "Every 10 times this ship fires her Main Guns: fires a special barrage.",
+    "icon": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/skill/802360.png",
+    "max_level": 1
+  },
+  "802365": {
+    "id": 802365,
+    "type": 3,
+    "name": "Flickering Light - Soobrazitelny I",
+    "desc": "[Operation Siren]\nEvery 15 times this ship fires her Main Guns: fires a special barrage. When fighting humanoid Siren fleets or Boss fleets: reduces this ship's DMG taken by 2.0%.",
+    "icon": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/skill/802360.png",
+    "max_level": 1
+  },
+  "802367": {
+    "id": 802367,
+    "type": 3,
+    "name": "Flickering Light - Soobrazitelny II",
+    "desc": "[Operation Siren]\nEvery 10 times this ship fires her Main Guns: fires a special barrage. When fighting humanoid Siren fleets or Boss fleets: reduces this ship's DMG taken by 6.0%.",
+    "icon": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/skill/802360.png",
+    "max_level": 1
+  },
   "802370": {
     "id": 802370,
     "type": 1,
@@ -21599,52 +21647,60 @@
     "icon": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/skill/802430.png",
     "max_level": 1
   },
-  "802340": {
-    "id": 802340,
+  "802440": {
+    "id": 802440,
     "type": 1,
-    "name": "Super Combat Amplifier",
-    "desc": "At the start of battle, increases this ship's FP and TRP by 5.0% (15.0%). Every 20s: 70.0% chance to fire a Lv.1 (Lv.10) special barrage, restoring 1.0% (5.0%) of this ship's Max HP (DMG is based on the skill's level; healing effect can only activate up to twice per battle); increases this ship's DMG dealt to enemies hit by this special barrage by 5.0% (15.0%).",
-    "icon": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/skill/802340.png",
+    "name": "Rapid Invocation",
+    "desc": "Every 10s: fires a Lv.1 (Lv.10) special barrage (DMG is based on the skill's level). When this ship hits the same enemy with her Main Guns 15 times, she gains [Rapid Invocation] (The next time this ship launches her torpedoes, she launches another wave of torpedoes and fires a Lv.1 (Lv.10) special barrage); when the effects of [Rapid Invocation] are activated, the hit count towards the next activation is reset.",
+    "icon": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/skill/802440.png",
     "max_level": 10
   },
-  "802350": {
-    "id": 802350,
-    "type": 2,
-    "name": "Once a Genius Mechanic, Always a Genius Mechanic",
-    "desc": "Every 15s: 15.0% (30.0%) chance to deploy a smokescreen for 5s, increasing the Evasion Rate of ships inside by 20.0% (40.0%) (does not stack with other smokescreen effects; the greatest effect takes precedence). When this ship is NOT inside a smokescreen: increases this ship's EVA by 5.0% (15.0%).",
-    "icon": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/skill/802350.png",
+  "802450": {
+    "id": 802450,
+    "type": 3,
+    "name": "Administrator of the Bibliothèque",
+    "desc": "At the start of battle, increases this ship's FP by 5.0% (15.0%). Every 10s: further increases this ship's FP by 1.5% (5.0%) (stacks up to 3 times); at maximum stacks, increases this ship's Crit Rate by 10.0% (20.0%) and reduces her DMG taken by 10.0% (20.0%) until the end of battle.",
+    "icon": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/skill/802450.png",
     "max_level": 10
   },
-  "802361": {
-    "id": 802361,
+  "802460": {
+    "id": 802460,
     "type": 3,
-    "name": "Flickering Light - Soobrazitelny I",
-    "desc": "Every 15 times this ship fires her Main Guns: fires a special barrage.",
-    "icon": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/skill/802360.png",
+    "name": "Tomorrow's Secret Tome",
+    "desc": "Increases this ship's SPD by 1 (7). At the start of battle: increases this ship's ACC and RLD by 1.2% (3.0%) for every ship in the Main Fleet, and EVA and AA by 1.2% (3.0%) for every ship in the Vanguard; if there are 3 ships in the Vanguard: restores 1.0% (5.0%) of this ship's Max HP.",
+    "icon": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/skill/802460.png",
+    "max_level": 10
+  },
+  "802471": {
+    "id": 802471,
+    "type": 4,
+    "name": "Cinders of Hope - Le Terrible I",
+    "desc": "Every 12 times this ship fires her Main Guns: fires a special barrage.",
+    "icon": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/skill/802470.png",
     "max_level": 1
   },
-  "802362": {
-    "id": 802362,
-    "type": 3,
-    "name": "Flickering Light - Soobrazitelny II",
-    "desc": "Every 10 times this ship fires her Main Guns: fires a special barrage.",
-    "icon": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/skill/802360.png",
+  "802472": {
+    "id": 802472,
+    "type": 4,
+    "name": "Cinders of Hope - Le Terrible II",
+    "desc": "Every 8 times this ship fires her Main Guns: fires a special barrage.",
+    "icon": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/skill/802470.png",
     "max_level": 1
   },
-  "802365": {
-    "id": 802365,
-    "type": 3,
-    "name": "Flickering Light - Soobrazitelny I",
-    "desc": "[Operation Siren]\nEvery 15 times this ship fires her Main Guns: fires a special barrage. When fighting humanoid Siren fleets or Boss fleets: reduces this ship's DMG taken by 2.0%.",
-    "icon": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/skill/802360.png",
+  "802475": {
+    "id": 802475,
+    "type": 4,
+    "name": "Cinders of Hope - Le Terrible I",
+    "desc": "[Operation Siren]\nEvery 12 times this ship fires her Main Guns: fires a special barrage. When fighting humanoid Sirens or Boss fleets: increases this ship's DMG dealt by 3.0%.",
+    "icon": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/skill/802470.png",
     "max_level": 1
   },
-  "802367": {
-    "id": 802367,
-    "type": 3,
-    "name": "Flickering Light - Soobrazitelny II",
-    "desc": "[Operation Siren]\nEvery 10 times this ship fires her Main Guns: fires a special barrage. When fighting humanoid Siren fleets or Boss fleets: reduces this ship's DMG taken by 6.0%.",
-    "icon": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/skill/802360.png",
+  "802477": {
+    "id": 802477,
+    "type": 4,
+    "name": "Cinders of Hope - Le Terrible II",
+    "desc": "[Operation Siren]\nEvery 8 times this ship fires her Main Guns: fires a special barrage. When fighting humanoid Sirens or Boss fleets: increases this ship's DMG dealt by 8.0%.",
+    "icon": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/skill/802470.png",
     "max_level": 1
   },
   "901010": {
@@ -22815,6 +22871,14 @@
     "icon": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/skill/11470.png",
     "max_level": 10
   },
+  "1011810": {
+    "id": 1011810,
+    "type": 1,
+    "name": "Fight to Win!+",
+    "desc": "At the start of battle, increases this ship's FP and ACC by 5.0% (15.0%). When this ship fires her Main Guns: 50.0% (100.0%) chance to fire an improved special frontal barrage (DMG is based on the skill's level).\nEvery odd-numbered time this ship fires her Main Guns each battle: reduces the SPD of all enemies on the battlefield to 0 for 0.5 (1.5) seconds; enemies affected by this effect take 5.0% (15.0%) increased shelling DMG from Kaga(BB) for 8s.",
+    "icon": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/skill/11810.png",
+    "max_level": 10
+  },
   "1013910": {
     "id": 1013910,
     "type": 1,
@@ -22989,6 +23053,22 @@
     "name": "Soaring Silver Wings+",
     "desc": "When this ship readies an airstrike: launches a special Lv.1 (Lv.10) aerial barrage with SB2C Helldivers (DMG is based on the skill's level); bombs and rockets from this barrage inflict Armor Break when hitting enemy BBs, BCs, and BBVs (this effect does not stack; only the highest value is applied). Every 20s during battle: fires a Lv.1 (Lv.10) special barrage (DMG is based on the skill's level). Once per battle, when this ship falls below 30.0% HP as a result of DMG taken: restores 4.5% (12.0%) of this ship's Max HP.",
     "icon": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/skill/13070.png",
+    "max_level": 10
+  },
+  "1011330": {
+    "id": 1011330,
+    "type": 3,
+    "name": "Roaring Glory+",
+    "desc": "While this ship is afloat: increases allied Kongou-class BBs' FP and ACC by 10.0% (20.0%), and EVA by 5.0% (20.0%). At the start of battle, if this ship has Sakura Empire gear equipped: reduces the loading time of this ship's Main Gun salvo by 10.0%.\nWhen an allied Kongou-class BB fires her Main Guns: increases that ship's shelling DMG dealt by 1.5% (6.0%) until the end of battle (stacks up to 3 times).",
+    "icon": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/skill/11330.png",
+    "max_level": 10
+  },
+  "1013100": {
+    "id": 1013100,
+    "type": 1,
+    "name": "Blazing Burst Wings+",
+    "desc": "When this ship fires her Main Guns: 30.0% (50.0%) chance to increase her Main Gun DMG by 50.0% for 3s (5s cooldown between activations), and 70.0% (100%) chance to fire an improved special barrage (DMG is based on the skill's level; 5s cooldown between activations).",
+    "icon": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/skill/13100.png",
     "max_level": 10
   },
   "1019170": {
@@ -23397,6 +23477,22 @@
     "name": "Wolf Pack Tactics - U-73",
     "desc": "For each Iron Blood SS in the fleet: increases this boat's TRP, RLD, and ACC by 1.5% (6.0%). When this boat's OXY reaches 0 and she resurfaces: fires a Lv.1 (Lv.10) special barrage (DMG is based on the skill's level), inflicting a special Flooding debuff that deals DMG over time for 15s (Flooding DMG is based on this ship's TRP stat).",
     "icon": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/skill/3610.png",
+    "max_level": 10
+  },
+  "1090520": {
+    "id": 1090520,
+    "type": 1,
+    "name": "Wolf Pack Tactics - U-522",
+    "desc": "When sortied, increases this boat's TRP, ACC, and RLD by 1.5% (7.0%) for each Iron Blood SS in the fleet. 3s after the start of battle: moves forward a certain distance to place Lv.1 (Lv.10) sea mines (DMG is based on the skill's level), then returns to her original position. When a sea mine is triggered, if there are other Iron Blood SSs in the fleet: fires a Lv.1 (Lv.10) special barrage towards enemies that has a 30.0% chance to inflict Flooding for 24s (Flooding DMG is based on this ship's TRP, and does not stack with itself).",
+    "icon": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/skill/3610.png",
+    "max_level": 10
+  },
+  "1090530": {
+    "id": 1090530,
+    "type": 3,
+    "name": "Artillery Command - London",
+    "desc": "During combat, increases the Vanguard's FP by 5.0% (15.0%) (does not stack with other command skills that have a similar effect). At the start of battle, increases the efficiency of this ship's second gear slot by 50.0% (100%).",
+    "icon": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/skill/1000.png",
     "max_level": 10
   }
 }
