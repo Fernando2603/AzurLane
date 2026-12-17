@@ -9519,6 +9519,126 @@
     "icon": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/skill/153100.png",
     "max_level": 10
   },
+  "153110": {
+    "id": 153110,
+    "type": 1,
+    "name": "Prune Away",
+    "desc": "At the start of battle, increases this ship's FP and RLD by 10.0% (20.0%). Every 15s during battle: fires a Lv.1 (Lv.10) special barrage (DMG is based on the skill's level); enemies hit by this special barrage are inflicted with the [Pruned Away] status for 8s, reducing their SPD by 20.0% and increasing their DMG taken by 5.0% for 8s (this effect does not stack). If an enemy with [Pruned Away] is sunk by a subsequent attack: triggers this skill's Lv.1 (Lv.10) special barrage again (DMG is based on the skill's level).",
+    "icon": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/skill/153110.png",
+    "max_level": 10
+  },
+  "153120": {
+    "id": 153120,
+    "type": 2,
+    "name": "The Meticulous Targeteer",
+    "desc": "At the start of battle, increases this ship's AA and EVA by 10.0% (20.0%), and SPD by 4. Once per battle, when allied Vanguard ships have taken a total of 10 instances of DMG: until the end of battle, reduces this ship's SPD by 4, and reduces the Vanguard fleet's DMG taken by 4.0% (10.0%).",
+    "icon": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/skill/153120.png",
+    "max_level": 10
+  },
+  "153130": {
+    "id": 153130,
+    "type": 1,
+    "name": "Lucky and Luxurious",
+    "desc": "Increases this ship's FP by 1.0% (10.0%). Every 25s: fires a Lv.1 (Lv.10) special barrage (DMG is based on the skill's level); enemies hit by this barrage are inflicted with [Radar Designated] for 10s. During battle, increases the DMG taken by enemies with [Radar Designated] by 1.5% (6.0%).",
+    "icon": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/skill/153130.png",
+    "max_level": 10
+  },
+  "153140": {
+    "id": 153140,
+    "type": 1,
+    "name": "Greedy Gunslinger",
+    "desc": "3s after the start of battle, and every 15s during battle: fires a Lv.1 (Lv.10) special barrage (DMG is based on the skill's level). Every 5s, and every time this ship defeats an enemy: increases this ship's FP and RLD by 1.0% (5.0%) until the end of battle (stacks up to 4 times).",
+    "icon": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/skill/153140.png",
+    "max_level": 10
+  },
+  "153150": {
+    "id": 153150,
+    "type": 2,
+    "name": "Steadfast Pursuit",
+    "desc": "At the start of battle: increases this ship's TRP and EVA by 5.0% (15.0%). Once per battle, if another Vanguard ship falls below 20.0% Max HP as a result of DMG taken: reduces that ship's DMG taken by 5.0% (15.0%) until the end of battle; if that ship is an Iris Libre or Vichya Dominion ship: also restores 8.0% of that ship's Max HP.",
+    "icon": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/skill/153150.png",
+    "max_level": 10
+  },
+  "153160": {
+    "id": 153160,
+    "type": 1,
+    "name": "Doomsday Burst: Judgment Cannon",
+    "desc": "Increases this ship's Salvo capacity by 1. At the start of battle, increases this ship's FP by 5.0% (15.0%) and RLD by 1.0% (10.0%). 3s after this ship fires her second Salvo each battle: instantly loads 1 additional Salvo (does not affect any Salvos that are currently reloading, and cannot exceed the Salvo capacity limit), then increases this ship's AA and EVA by 1.0% (10.0%) until the end of battle.",
+    "icon": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/skill/153160.png",
+    "max_level": 10
+  },
+  "153170": {
+    "id": 153170,
+    "type": 2,
+    "name": "Spear Module: Ordershaper",
+    "desc": "When this ship fires her equipped Main Guns: performs a Lv.1 (Lv.10) special spear attack, creating a damaging zone around the point of impact that lasts for 3s (DMG is based on the skill's level); enemies inside the zone are inflicted with 1 stack of [Ordershaper] (1 stack is removed when the zone disappears or when the affected target leaves the zone). Enemies with [Ordershaper] have their AA reduced by 3.0%, SPD reduced by 30.0% (60.0%), and take DMG over time for each stack of [Ordershaper] (DMG is based on the skill's level). When a stack of [Ordershaper] is removed, the affected target's speed becomes 0 for 1s, then gradually recovers over 2s. If any enemies with [Ordershaper] are present on the battlefield: reduces the Vanguard fleet's DMG taken by 1.0% (10.0%). Once per battle, if an allied ship's HP falls below 25.0% as a result of DMG taken: Normandie's next special spear attack restores 4.5% (12.0%) of that ship's Max HP.",
+    "icon": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/skill/153170.png",
+    "max_level": 10
+  },
+  "153180": {
+    "id": 153180,
+    "type": 3,
+    "name": "Conquérante Unit: Invincible March",
+    "desc": "At the start of battle: increases the whole fleet's ACC by 3.5% (8.0%) (increases Iris Libre and Vichya Dominion ships' ACC by 4.5% (12.0%)). As long as this ship is afloat, whenever a fleet that this ship is NOT in engages in battle: at the start of battle, increases the FP of BBs, BCs, and BBVs in that fleet by 3.5% (8.0%); then, 18s after the start of battle: fires a Lv.1 (Lv.10) supporting barrage (DMG is based on the skill's level).",
+    "icon": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/skill/153180.png",
+    "max_level": 10
+  },
+  "153190": {
+    "id": 153190,
+    "type": 3,
+    "name": "所向披靡的征服跨队效果",
+    "desc": "所向披靡的征服跨队效果使用ID",
+    "icon": null,
+    "max_level": 10
+  },
+  "153200": {
+    "id": 153200,
+    "type": 3,
+    "name": "A Story With a Dash of Romance",
+    "desc": "When sortied: the fleet that this ship is in can use the special [Dash of Romance] formation. [Dash of Romance] increases the Vanguard fleet's EVA by 40.0% but reduces its FP by 8.0%.\nAs long as this ship is afloat, whenever a fleet that this ship is NOT in engages in battle: fires a Lv.1 (Lv.10) supporting barrage 5s after the start of battle (DMG is based on the skill's level); when the flagship of that fleet launches her first Airstrike or fires her first Salvo during that battle: fires another Lv.1 (Lv.10) supporting barrage (DMG is based on the skill's level), reducing the EVA of enemies hit by 5.0% for 5s.\nAt the start of battle, increases Le Fantasque-class ships' DMG dealt to enemies with lower EVA than Le Fantasque by 3.5% (8.0%).",
+    "icon": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/skill/153200.png",
+    "max_level": 10
+  },
+  "153210": {
+    "id": 153210,
+    "type": 3,
+    "name": "A Story With a Dash of Romance",
+    "desc": "空想跨队和阵型buff预留",
+    "icon": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/skill/153200.png",
+    "max_level": 10
+  },
+  "153220": {
+    "id": 153220,
+    "type": 1,
+    "name": "I'll Decide How This Story Ends!",
+    "desc": "At the start of battle: increases this ship's FP and TRP by 10.0% (20.0%). During battle, each time this ship fires her equipped Main Guns: fires an additional Lv.1 (Lv.10) barrage (DMG is based on the skill's level), reducing the EVA of enemies hit by 5.0% for 3s (does not stack).\nDuring battle, when an allied Main Fleet ship fires a Salvo or launches an Airstrike: Le Fantasque enters the [Romantic Advent] state if she is currently not in the [Romantic Advent] state; upon doing so, she targets 1 enemy (prioritizes humanoid enemies) and increases its DMG taken by 5.0% for 5s. Additionally, activates one of the following effects depending on the type of attack performed by the ally which triggered [Romantic Advent]:\n1) If activated by a Salvo: increases Le Fantasque's FP by 5.0% (15.0%) for 5s, then fires a Lv.1 (Lv.10) special barrage (DMG is based on the skill's level and this ship's FP; the barrage prioritizes the enemy targeted by [Romantic Advent]). If the fleet is in the [Dash of Romance] formation: Le Fantasque also performs a Lv.1 (Lv.10) special slash attack.\n2) If activated by an Airstrike: increases Le Fantasque's AVI by 150 (600) for 5s, then launches a Lv.1 (Lv.10) special airstrike (DMG is based on the skill's level and this ship's AVI). If the fleet is in the [Dash of Romance] formation: also performs a sonar scan that renders enemy SSs detected for 5s;\n5s after entering the [Romantic Advent] state: Le Fantasque fires a Lv.1 (Lv.10) special barrage lasting for 1.5s (DMG is based on the skill's level and this ship's TRP), then exits the [Romantic Advent] state.",
+    "icon": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/skill/153220.png",
+    "max_level": 10
+  },
+  "153230": {
+    "id": 153230,
+    "type": 2,
+    "name": "Guardian of Love and Happiness",
+    "desc": "At the start of battle, increases this ship's EVA by 10.0% (20.0%). Whenever this ship takes DMG: 5.0% (15.0%) chance to increase her SPD by 3 and reduce her DMG taken by 10.0% (20.0%) for 5s (8s cooldown between activations).\nDuring battle, each time this ship fires her torpedoes: restores 2.0% of this ship's Max HP; if the fleet is in the [Dash of Romance] formation when this effect activates: additionally restores 2.0% HP to the ship with the lowest HP percentage in the fleet.\nOnce per battle, when this ship's HP falls below 40.0% as a result of DMG taken: increases this ship's Evasion Rate by 4.0% (10.0%) for 5s; if the fleet is in the [Dash of Romance] formation: this ship additionally restores 2.0% HP per second for 5s.",
+    "icon": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/skill/153230.png",
+    "max_level": 10
+  },
+  "153240": {
+    "id": 153240,
+    "type": 2,
+    "name": "Savior's Shieldwings",
+    "desc": "At the start of battle, reduces this ship's DMG taken by 5.0% (15.0%) and increases this ship's EVA by 5.0% (15.0%). Every 20s: generates a barrier that can absorb up to 1.5% (6.0%) of this ship's Max HP, lasting for 10s. When this effect is activated: 40.0% (70%) chance to additionally reduce the Vanguard fleet's DMG taken by 50.0% for 8s.",
+    "icon": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/skill/153240.png",
+    "max_level": 10
+  },
+  "153250": {
+    "id": 153250,
+    "type": 1,
+    "name": "The Swordsworn Chevalier",
+    "desc": "At the start of battle, increases this ship's FP and TRP by 5.0% (15.0%). Every 20s: fires a Lv.1 (Lv.10) special barrage (DMG is based on the skill's level); enemies hit by this barrage take 4.0% (10.0%) increased DMG from Chevalier Paul for 10s.",
+    "icon": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/skill/153250.png",
+    "max_level": 10
+  },
   "18010": {
     "id": 18010,
     "type": 1,
@@ -15509,6 +15629,38 @@
     "name": "All Out Assault II",
     "desc": "Activates All Out Assault II: Molotov once every 8 times the Main Guns are fired.",
     "icon": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/skill/30750.png",
+    "max_level": 1
+  },
+  "30761": {
+    "id": 30761,
+    "type": 1,
+    "name": "All Out Assault I",
+    "desc": "Activates All Out Assault I: Georges Leygues once every 12 times the Main Guns are fired.",
+    "icon": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/skill/30760.png",
+    "max_level": 1
+  },
+  "30762": {
+    "id": 30762,
+    "type": 1,
+    "name": "All Out Assault II",
+    "desc": "Activates All Out Assault II: Georges Leygues once every 8 times the Main Guns are fired.",
+    "icon": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/skill/30760.png",
+    "max_level": 1
+  },
+  "30771": {
+    "id": 30771,
+    "type": 1,
+    "name": "All Out Assault I",
+    "desc": "Activates All Out Assault I: Le Fantasque once every 15 times the Main Guns are fired.",
+    "icon": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/skill/30770.png",
+    "max_level": 1
+  },
+  "30772": {
+    "id": 30772,
+    "type": 1,
+    "name": "All Out Assault II",
+    "desc": "Activates All Out Assault II: Le Fantasque once every 10 times the Main Guns are fired.",
+    "icon": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/skill/30770.png",
     "max_level": 1
   },
   "101010": {
@@ -21701,6 +21853,62 @@
     "name": "Cinders of Hope - Le Terrible II",
     "desc": "[Operation Siren]\nEvery 8 times this ship fires her Main Guns: fires a special barrage. When fighting humanoid Sirens or Boss fleets: increases this ship's DMG dealt by 8.0%.",
     "icon": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/skill/802470.png",
+    "max_level": 1
+  },
+  "802480": {
+    "id": 802480,
+    "type": 1,
+    "name": "Corona of the Black Sun",
+    "desc": "At the start of battle, increases this ship's FP and ACC by 5.0% (15.0%). At the start of battle, and every time this ship finishes loading a Salvo: inflicts [Black Sun's Judgment] on one random enemy (prioritizes humanoid enemies), increasing its DMG taken from Clemenceau META by 1.0% (10.0%) (does not stack).\nWhen this ship fires a Salvo: fires a Lv.1 (Lv.10) special barrage (DMG is based on the skill's level); additionally, if there is another META, Iris Libre, or Vichya Dominion ship in the fleet: reduces the SPD of all enemies with [Black Sun's Judgment] to 0 for 1.5s, and reduces their FP, TRP, and AVI by 10.0% for 3s.",
+    "icon": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/skill/802480.png",
+    "max_level": 10
+  },
+  "802490": {
+    "id": 802490,
+    "type": 3,
+    "name": "The Dawnstar of Hope",
+    "desc": "At the start of battle, increases this ship's AA by 5.0% (15.0%); if there is at least one Iris Libre or Vichya Dominion ship in the fleet: increases this ship's RLD by 5.0% (15.0%); if there is at least one other META ship in the fleet: increases this ship's Main Gun Crit Rate by 5.0% (15.0%). If this ship is in the Flagship position: increases this ship's EVA by 5.0% (15.0%), and reduces the number of ships needed to activate the RLD and Main Gun Crit Rate-increasing effects of this skill by 1.",
+    "icon": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/skill/802490.png",
+    "max_level": 10
+  },
+  "802500": {
+    "id": 802500,
+    "type": 1,
+    "name": "Gospel of the Order",
+    "desc": "At the start of battle, increases this ship's Main Gun Crit DMG by 5.0% (15.0%); additionally, this ship's first manually aimed salvo of each battle is guaranteed to critically hit. During battle, reduces this ship's shelling and torpedo DMG taken by 1.0% (10.0%). When this ship fires a Salvo: if this ship has the lowest current percentage of HP, restores 2.0% of this ship's Max HP.",
+    "icon": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/skill/802500.png",
+    "max_level": 10
+  },
+  "802511": {
+    "id": 802511,
+    "type": 3,
+    "name": "Cinders of Hope - Clemenceau I",
+    "desc": "[Operation Siren]\nWhen fighting humanoid Siren fleets or Boss fleets: increases this ship's DMG dealt by 3.0%.",
+    "icon": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/skill/802510.png",
+    "max_level": 1
+  },
+  "802512": {
+    "id": 802512,
+    "type": 3,
+    "name": "Cinders of Hope - Clemenceau II",
+    "desc": "[Operation Siren]\nWhen fighting humanoid Siren fleets or Boss fleets: increases this ship's DMG dealt by 8.0%.",
+    "icon": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/skill/802510.png",
+    "max_level": 1
+  },
+  "802515": {
+    "id": 802515,
+    "type": 3,
+    "name": "Cinders of Hope - Clemenceau I",
+    "desc": "[Operation Siren]\nWhen fighting humanoid Siren fleets or Boss fleets: increases this ship's DMG dealt by 3.0%.",
+    "icon": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/skill/802510.png",
+    "max_level": 1
+  },
+  "802517": {
+    "id": 802517,
+    "type": 3,
+    "name": "Cinders of Hope - Clemenceau II",
+    "desc": "[Operation Siren]\nWhen fighting humanoid Siren fleets or Boss fleets: increases this ship's DMG dealt by 8.0%.",
+    "icon": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/skill/802510.png",
     "max_level": 1
   },
   "901010": {

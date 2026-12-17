@@ -4566,5 +4566,21 @@
     "bitrate": 160.0,
     "sample_rate": 48000,
     "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/bgm/story-richang-afterschool.ogg"
+  },
+  "theme-lefantasque-dream": {
+    "title": "theme-lefantasque-dream",
+    "size": 1841890,
+    "duration": 91.328,
+    "bitrate": 160.0,
+    "sample_rate": 48000,
+    "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/bgm/theme-lefantasque-dream.ogg"
+  },
+  "story-normandy-pv": {
+    "title": "story-normandy-pv",
+    "size": 1013929,
+    "duration": 51.456,
+    "bitrate": 160.0,
+    "sample_rate": 48000,
+    "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/bgm/story-normandy-pv.ogg"
   }
 }

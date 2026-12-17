@@ -649,6 +649,11 @@
     "name": "Cross Brooch",
     "desc": "When equipped by a Vanguard ship: if your Flagship is a Vichya Dominion BB or BC, when your Flagship fires her Main Guns: fires an additional special barrage."
   },
+  "61190": {
+    "id": 61190,
+    "name": "Protector's Heart",
+    "desc": "When equipped by Le Fantasque: 15s after the start of battle, Le Fantasque fires a Lv. 10 supporting barrage and generates a barrier for both Le Fantasque and the frontmost ship of the Vanguard fleet that absorbs up to 2.0% of their Max HP, lasting up to 15s (if Le Fantasque is also the frontmost ship of the Vanguard: instead generates 1 barrier for her worth 4.0% of her Max HP)."
+  },
   "6450": {
     "id": 6450,
     "name": "Overheating",

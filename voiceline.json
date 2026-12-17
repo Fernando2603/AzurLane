@@ -12739,6 +12739,10 @@
       "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/102120/feeling5.ogg",
       "line": "... Didn't I tell you they're not this big just because I wanted them to be? Well, if you like them that much... then maybe they're not so bad..."
     },
+    "headtouch": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/102120/headtouch.ogg",
+      "line": "Eep! Wh-why'd you go and do that? You're making a mess of my hair..."
+    },
     "home": {
       "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/102120/home.ogg",
       "line": "Good work. What, are you not satisfied until I say something mean?"
@@ -12810,6 +12814,42 @@
     "gift_prefer": {
       "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/102120/gift_prefer.ogg",
       "line": "...You must be giving me something nice just so you can do something weird to me..."
+    },
+    "feeling5_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/102120/feeling5_ex.ogg",
+      "line": "You always see through my facade and keep me from pushing you away... If you're going to hold my hand that tightly, then you can't let go anymore, okay? If you leave me all alone... I-I'll never forgive you!"
+    },
+    "headtouch_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/102120/headtouch_ex.ogg",
+      "line": "Feels like I've calmed down enough to act normal... C-can you keep doing that, please?"
+    },
+    "home_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/102120/home_ex.ogg",
+      "line": "You're late... If you're that busy, then I can help you out a little, alright? Don't shoulder everything alone."
+    },
+    "login_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/102120/login_ex.ogg",
+      "line": "Phew... You're here. Don't just stand there like a doofus – get to work, already... Don't you have a lot left to do? Just call me if you need help. I'll... stay with you all day."
+    },
+    "main4_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/102120/main4_ex.ogg",
+      "line": "Wh-what do you think you're looking at me for? Staring at me won't make me all sweet and friendly... Ugh, what's with the look in your eye? Turn away, or something..."
+    },
+    "main5_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/102120/main5_ex.ogg",
+      "line": "Hey... If you're tired, give me your hand. I can't say any mushy stuff, but if holding hands helps... then I can do that."
+    },
+    "main6_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/102120/main6_ex.ogg",
+      "line": "I can be a little hard to deal with sometimes, but you never let go of my hand... Should I thank you at times like this? Ugh... Come on, it's way too corny for me to say..."
+    },
+    "touch_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/102120/touch_ex.ogg",
+      "line": "Geez... I know I said you can do what you want, but... time and place, you know?"
+    },
+    "touch2_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/102120/touch2_ex.ogg",
+      "line": "D-do what you want. It's not like I... don't like this, or anything."
     }
   },
   "102121": {
@@ -13057,6 +13097,10 @@
       "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/102130/feeling5.ogg",
       "line": "Whew… Cleaning is always such a pain… Hey, why don't we go on a date somewhere, Commander?"
     },
+    "headtouch": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/102130/headtouch.ogg",
+      "line": "If it'll help you relax, then I'm happy to spoil you all you want."
+    },
     "home": {
       "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/102130/home.ogg",
       "line": "Always remember: \"the feud chair is unpredictable\"… Hmm, I heard that from someone, but who…?"
@@ -13132,6 +13176,50 @@
     "gift_prefer": {
       "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/102130/gift_prefer.ogg",
       "line": "Thanks~ In exchange, I'll share some of my luck with you."
+    },
+    "detail_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/102130/detail_ex.ogg",
+      "line": "Keep staring at me like that, and I'll get shy... Juist kidding! Heehee. Is it my turn to give YOU a head-to-toe inspection? Well... Com-man-der?♡"
+    },
+    "feeling5_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/102130/feeling5_ex.ogg",
+      "line": "Whenever I catch you staring at me, it makes me really happy. But now that I think about it, my eyes always drift to you, too... Oh? Why have you gone quiet, Commander? Are you waiting for me to take your hand? Heehee."
+    },
+    "headtouch_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/102130/headtouch_ex.ogg",
+      "line": "You can pet me more. I'm already obsessed with you, you know."
+    },
+    "home_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/102130/home_ex.ogg",
+      "line": "Good work today. You've had enough of boring numbers and documents – you need a sweet embrace where you can truly relax. Heehee, don't be embarrassed. Just come here, you."
+    },
+    "login_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/102130/login_ex.ogg",
+      "line": "You're looking eager today, Commander. But you'll need a little more luck to overcome today's challenges... Heehee, come here. I'll give you a little boost."
+    },
+    "main4_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/102130/main4_ex.ogg",
+      "line": "Even if we're just listening to the rain, having you by my side makes it fun. Don't you feel the same way? Heehee."
+    },
+    "main5_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/102130/main5_ex.ogg",
+      "line": "Stay still, Commander. I'll button your shirt for you... Heehee, I felt your pulse quicken. Are you that nervous over a little contact?"
+    },
+    "main6_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/102130/main6_ex.ogg",
+      "line": "You've been working so hard. Lay your head here, and I'll help you fully relax in my own special way..."
+    },
+    "mission_complete_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/102130/mission_complete_ex.ogg",
+      "line": "Perfectly done. Here's your reward for being so good for me. Mwah!"
+    },
+    "touch_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/102130/touch_ex.ogg",
+      "line": "Commander... Are you testing me? Or do you just want to be spoiled? Heehee, so naughty~"
+    },
+    "touch2_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/102130/touch2_ex.ogg",
+      "line": "Looks like you can't bear to wait any longer... Should we lock the door, Commander?♡"
     }
   },
   "102131": {
@@ -13312,6 +13400,52 @@
     "win_mvp": {
       "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/102134/win_mvp.ogg",
       "line": "Now I can go back to enjoying my voyage with the Commander."
+    }
+  },
+  "102139": {
+    "feeling5": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/102139/feeling5.ogg",
+      "line": "You have eyes for nothing but me now... Heehee, I just love feeling like we're melting into one another. Don't you think that's the perfect kind of relationship? My dear Commander...♡"
+    },
+    "headtouch": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/102139/headtouch.ogg",
+      "line": "Surrendering myself to you and letting you pamper me is such a special feeling... Don't you stop until I say so, okay?"
+    },
+    "home": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/102139/home.ogg",
+      "line": "Aww, you little hard worker. You look like you're dying for a hug~ There, there. We're the only ones here, so you can be honest."
+    },
+    "login": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/102139/login.ogg",
+      "line": "Welcome back. You can't take your eyes off me, can you? Heehee, I can tell♪"
+    },
+    "main1": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/102139/main1.ogg",
+      "line": "...You think I've changed? Heehee, I'm still the same person no matter how strong I become. I'll always be the St. Louis who holds you gently whenever you're feeling tired."
+    },
+    "main2": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/102139/main2.ogg",
+      "line": "When I love something, I want to keep it firmly in hand. Otherwise, someone else might snatch it away... Right, Commander of mine?♥"
+    },
+    "main3": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/102139/main3.ogg",
+      "line": "That brow is awfully furrowed. Why don't you take a little break? I'll help you relax~"
+    },
+    "touch": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/102139/touch.ogg",
+      "line": "Oh? Are you using my new gear as an excuse to touch me? Heehee, well? Do you like what you feel?"
+    },
+    "touch2": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/102139/touch2.ogg",
+      "line": "Is that really enough for you? Here... You can take it further, if you want♡"
+    },
+    "unlock": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/102139/unlock.ogg",
+      "line": "Mm... The feeling of being truly in control is honestly addictive. Commander, I don't need to wait for fortune to smile on me any longer – I'll seize victory with my own hands for you."
+    },
+    "win_mvp": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/102139/win_mvp.ogg",
+      "line": "Heehee. Perfect from start to finish."
     }
   },
   "102140": {
@@ -14036,6 +14170,10 @@
       "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/102180/feeling5.ogg",
       "line": "My whole body is on a sugar rush, would you like me to show you? Hehe~ Give me your face… (pinch) How does it feel? Sweet, huh~"
     },
+    "headtouch": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/102180/headtouch.ogg",
+      "line": "Haha! Finally turning your attention to my face, huh~"
+    },
     "home": {
       "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/102180/home.ogg",
       "line": "You’re finally back~ Do you want to taste the new flavored ice cream cone in my hand?"
@@ -14111,6 +14249,46 @@
     "gift_prefer": {
       "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/102180/gift_prefer.ogg",
       "line": "Good stuff~ You're making me fall for you all over again♪"
+    },
+    "feeling5_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/102180/feeling5_ex.ogg",
+      "line": "Mwah... Is that enough sugar for one day? If not, I can kiss you a little more~ Oh, by the way, which one did you like more? Today's, or yesterday's? Hehe."
+    },
+    "headtouch_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/102180/headtouch_ex.ogg",
+      "line": "You think this spot is cuter? Pssh, no way... Kick, kick~ I'm gonna need to correct those tastes of yours."
+    },
+    "home_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/102180/home_ex.ogg",
+      "line": "You're finally back! Hold out your hand... Here's a new flavor of candy they just released today. I was patient and waited for you to try it with me, hehe!"
+    },
+    "login_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/102180/login_ex.ogg",
+      "line": "Ooh, welcome back~ Candy? I'm all out... Just kidding! I saved one just for you, Commander. Open that mouth for me, and say \"ah\"!"
+    },
+    "main4_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/102180/main4_ex.ogg",
+      "line": "Bored... Commander, play a game with me. Try and guess what flavor of candy is in my mouth right now. If you guess right, you can have half!"
+    },
+    "main5_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/102180/main5_ex.ogg",
+      "line": "What if we opened a candy store together someday? You can work the register, and I... will be the taste-tester, of course."
+    },
+    "main6_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/102180/main6_ex.ogg",
+      "line": "My feet are kinda sore... Can you give me a massage? Satisfy me, and I'll treat you to my favorite ice cream."
+    },
+    "touch_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/102180/touch_ex.ogg",
+      "line": "Want some candy? But I just put the last one in my mouth... Hehe, you can still have it if you want it, though♪"
+    },
+    "touch2_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/102180/touch2_ex.ogg",
+      "line": "Heheh... Want me to step on you again? You like this, don't you?"
+    },
+    "win_mvp_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/102180/win_mvp_ex.ogg",
+      "line": "Another win for me~ For my reward... I want you to unwrap my candy and feed it to me."
     }
   },
   "102181": {
@@ -27751,6 +27929,10 @@
       "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/107050/feeling5.ogg",
       "line": "Yes. I believe in you, Commander, as well as myself and the present day... The light beyond the darkness... I think I've finally found it"
     },
+    "headtouch": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/107050/headtouch.ogg",
+      "line": "Am I... really worthy of your attention?"
+    },
     "home": {
       "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/107050/home.ogg",
       "line": "You're not hurt... That's good"
@@ -27826,6 +28008,50 @@
     "gift_prefer": {
       "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/107050/gift_prefer.ogg",
       "line": "I thought I told you that going this far... is going to make me seriously..."
+    },
+    "detail_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/107050/detail_ex.ogg",
+      "line": "I won't avoid your gaze any longer. In fact, I feel more at ease when you're looking at me now..."
+    },
+    "expedition_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/107050/expedition_ex.ogg",
+      "line": "My little eagle is calling for us... Let's get back to port. The commission team is waiting for your praise."
+    },
+    "feeling5_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/107050/feeling5_ex.ogg",
+      "line": "When I go to sleep, you're there. When I wake up, you're there... No matter the time, I'll never let go of your hand... and I'll never waver. Wherever you go is my home now."
+    },
+    "headtouch_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/107050/headtouch_ex.ogg",
+      "line": "Heehee. Your affirmation means the world to me."
+    },
+    "home_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/107050/home_ex.ogg",
+      "line": "I was waiting at the harbor for your return... As much faith as I have in you, I still wish to see you earlier sometimes..."
+    },
+    "login_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/107050/login_ex.ogg",
+      "line": "Welcome back, Commander. If you have any hard work, share it with me, okay? It's okay if you don't – I'm happy just being by your side, hehe."
+    },
+    "main4_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/107050/main4_ex.ogg",
+      "line": "Lately, I've started to think that thinking of myself wouldn't be so bad. So, for example... can we go for a walk on the beach together later? Heehee."
+    },
+    "main5_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/107050/main5_ex.ogg",
+      "line": "You look tired. Would you like to rest your head in my lap for a while? Don't worry about me... I'll be happy as long as I get to see you sleep peacefully."
+    },
+    "main6_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/107050/main6_ex.ogg",
+      "line": "A gentle breeze, drifting clouds, happy voices outside... It's all so relaxing. Most of all, you're here by my side. This must be the kind of peace I've been searching for."
+    },
+    "touch_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/107050/touch_ex.ogg",
+      "line": "Your hand is so warm... It's not just fortune that brought it to me, is it? Let's keep doing our best together, Commander."
+    },
+    "touch2_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/107050/touch2_ex.ogg",
+      "line": "Finally, you can feel my love in full..."
     }
   },
   "107051": {
@@ -29748,6 +29974,10 @@
       "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/107100/gift_prefer.ogg",
       "line": "Thank you, Commander. You've made me so happy."
     },
+    "battle_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/107100/battle_ex.ogg",
+      "line": "For freedom, for victory, and for the glory of the Commander!"
+    },
     "detail_ex": {
       "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/107100/detail_ex.ogg",
       "line": "Come to me with any worries you have, okay? When I see that you're troubled, I start to feel so down... And then that's two people for everyone to worry about. Heehee!"
@@ -29755,6 +29985,14 @@
     "expedition_ex": {
       "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/107100/expedition_ex.ogg",
       "line": "The commission team is back safe and sound. Shall we go and meet them together?"
+    },
+    "feeling5_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/107100/feeling5_ex.ogg",
+      "line": "Heehee... Your hands are always so warm. As long as my hand is in yours, I feel like I can happily go anywhere... whether into the abyss or to the end of the world."
+    },
+    "headtouch_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/107100/headtouch_ex.ogg",
+      "line": "Let me give you head pats in return, okay?"
     },
     "home_ex": {
       "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/107100/home_ex.ogg",
@@ -29776,6 +30014,18 @@
       "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/107100/main8_ex.ogg",
       "line": "Commander, what plans do you have for your next day off? We don't have to go far; I'm sure there are places around the port you haven't been to... Heehee."
     },
+    "mail_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/107100/mail_ex.ogg",
+      "line": "Commander, you have new mail. May I help you sort it out?"
+    },
+    "mission_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/107100/mission_ex.ogg",
+      "line": "Commander, you have missions left to do. Let's work on them together."
+    },
+    "mission_complete_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/107100/mission_complete_ex.ogg",
+      "line": "My little eagle told me that your mission rewards are in. Shall we go check on them?"
+    },
     "touch_ex": {
       "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/107100/touch_ex.ogg",
       "line": "Something troubling you, Commander?"
@@ -29783,6 +30033,10 @@
     "touch2_ex": {
       "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/107100/touch2_ex.ogg",
       "line": "There, there. Good Commander... Heehee!"
+    },
+    "upgrade_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/107100/upgrade_ex.ogg",
+      "line": "I've grown a little stronger... I hope I can be of more use to you now!"
     },
     "win_mvp_ex": {
       "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/107100/win_mvp_ex.ogg",
@@ -29949,6 +30203,52 @@
     "unlock": {
       "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/107103/unlock.ogg",
       "line": "Welcome to my... no, YOUR own bar, Commander. Relax a little and enjoy exclusive service courtesy of yours truly. Umm... Okay, what now?"
+    }
+  },
+  "107104": {
+    "feeling5": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/107104/feeling5.ogg",
+      "line": "If work has you exhausted, then snuggle into my arms and forget all your worries for a while. If my embrace can bring you peace... then I'd be more than happy to oblige♡"
+    },
+    "headtouch": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/107104/headtouch.ogg",
+      "line": "Mm... Your hands are warm. At this rate, I might just fall asleep in your arms..."
+    },
+    "home": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/107104/home.ogg",
+      "line": "Zzzz... Oh, I'm so sorry... This bed is so comfortable that I couldn't help myself... Heehee. Come and sleep with me soon, okay?"
+    },
+    "login": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/107104/login.ogg",
+      "line": "Commander, you worked really hard today. Lie down next to me, and let's share sweet dreams together~"
+    },
+    "main1": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/107104/main1.ogg",
+      "line": "Zzzz... Commander, don't leave my side... Mmnh..."
+    },
+    "main2": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/107104/main2.ogg",
+      "line": "In reality and in your dreams, I'll always be there with you. Let's have a peaceful rest, Commander."
+    },
+    "main3": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/107104/main3.ogg",
+      "line": "I saw you open your eyes just now... Were you worried I wouldn't be there when you woke up? Heehee, I'd never leave you~"
+    },
+    "main4": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/107104/main4.ogg",
+      "line": "Soft and comfy... Sleep tight, my sweet baby... Hmm? Commander, what's wrong? You don't want me to call you that? Heehee♡"
+    },
+    "touch": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/107104/touch.ogg",
+      "line": "Commander, you're staring... Do you want to sleep on my chest? Be my guest... Come on~"
+    },
+    "touch2": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/107104/touch2.ogg",
+      "line": "Do you want me to spoil you? Let's get to it, then...♡"
+    },
+    "unlock": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/107104/unlock.ogg",
+      "line": "A soft bed, beautiful dreams, and a warm embrace... I can offer you everything you would ever want. Just relax, and entrust yourself to me completely~♪"
     }
   },
   "107110": {
@@ -31155,6 +31455,10 @@
       "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/107170/feeling5.ogg",
       "line": "We were born as weapons of warfare, and I thought that is all we would ever be. But having spent time with you, I'm beginning to think... that there's more to our lives than war."
     },
+    "headtouch": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/107170/headtouch.ogg",
+      "line": "...I don't mind. Proceed."
+    },
     "home": {
       "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/107170/home.ogg",
       "line": "You've returned? ...Very well. Why don't we prepare for the next sortie?"
@@ -31230,6 +31534,46 @@
     "gift_prefer": {
       "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/107170/gift_prefer.ogg",
       "line": "I never thought I'd be getting a present from you. Thanks."
+    },
+    "detail_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/107170/detail_ex.ogg",
+      "line": "Your word choice, tone of voice, and changes in expression and eye contact... They all make you seem so much more alive than someone like me. I'd like to learn from you."
+    },
+    "feeling5_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/107170/feeling5_ex.ogg",
+      "line": "Would you mind if I keep coming to you, gazing at you and holding you in my arms like I just did? Hehe, if you don't mind... then it might get hard to control myself..."
+    },
+    "headtouch_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/107170/headtouch_ex.ogg",
+      "line": "...Keep going. Nobody gets to see this look on my face except for you."
+    },
+    "home_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/107170/home_ex.ogg",
+      "line": "Welcome back, Commander... How did my expression look when I greeted you? I hope it was welcoming, rather than cold."
+    },
+    "login_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/107170/login_ex.ogg",
+      "line": "How are you supposed to look \"natural\"? My research says you're supposed to relax, but this IS my relaxed face..."
+    },
+    "main4_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/107170/main4_ex.ogg",
+      "line": "I've prepared some topics of conversation for today. For example, \"The weather is nice today.\" \"Are you hungry?\" \"Are you tired from working overtime?\" Hmm... Did those sound too stilted?"
+    },
+    "main5_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/107170/main5_ex.ogg",
+      "line": "Some girls used to run away when they saw me, but lately, they've started talking to me... It's amazing how changing your expression can soften your vibe."
+    },
+    "main6_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/107170/main6_ex.ogg",
+      "line": "Commander, are you free today? Oh no, that's not what I'm supposed to say... \"Would you please go on a date with me?\" For some reason, it's so hard to say out loud..."
+    },
+    "touch_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/107170/touch_ex.ogg",
+      "line": "Can you come a little closer, please? If we sat shoulder to shoulder and linked our arms, like so... Wouldn't that be relaxing?"
+    },
+    "touch2_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/107170/touch2_ex.ogg",
+      "line": "Commander... Can you warn me next time?"
     }
   },
   "107171": {
@@ -33509,6 +33853,10 @@
       "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/108020/feeling5.ogg",
       "line": "H-hey, listen... If some day I don't come back from the battlefield, would you... Ahahaha! Like that's ever happening! C'mere! I'm gonna tickle you senseless!"
     },
+    "headtouch": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/108020/headtouch.ogg",
+      "line": "Ahaha~ Looks like you caught me, Commander~♪"
+    },
     "home": {
       "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/108020/home.ogg",
       "line": "Weeelcome back! ... Why's the paperwork been stacked into a pyramid? Gee, a strong wind must've done it~!"
@@ -33584,6 +33932,46 @@
     "gift_prefer": {
       "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/108020/gift_prefer.ogg",
       "line": "Oooh! Yeah, I'm taking that!"
+    },
+    "detail_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/108020/detail_ex.ogg",
+      "line": "Lately, my success rate of pranking you has been falling off a cliff. It's as if you're predicting my every move... But how?!"
+    },
+    "feeling5_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/108020/feeling5_ex.ogg",
+      "line": "If you can't find me one day, try searching one of the places we've been to together! I'll probably be hiding there, waiting for you to come~♪"
+    },
+    "headtouch_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/108020/headtouch_ex.ogg",
+      "line": "Urgh... Whenever you pat my head, all the prank plans I've been cooking up immediately go out the window... Commander, are you doing this on purpose?"
+    },
+    "home_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/108020/home_ex.ogg",
+      "line": "Welcome back! I made myself useful and cleaned up the break room for you– Hey, don't go looking under every nook and cranny! I didn't set up any unnecessary traps this time!"
+    },
+    "login_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/108020/login_ex.ogg",
+      "line": "Surprise! Bet I scared you real good that time! ...Huh? You were ready for me? Darn, looks like you've gotten more vigilant!"
+    },
+    "main4_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/108020/main4_ex.ogg",
+      "line": "Starting from today, Albacore will be your ever-reliable secretary ship! First, I'll start by helping you de-stress... by hiding all that troublesome paperwork of yours until tomorrow... Huh? What do you mean that's not okay?"
+    },
+    "main5_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/108020/main5_ex.ogg",
+      "line": "I've decided – no more pranks for the time being! I've noticed: I become a good girl all of a sudden, you won't stop looking over at me~♪"
+    },
+    "main6_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/108020/main6_ex.ogg",
+      "line": "Commander, hear me out. Let's build a pool inside the office! Then, I can do secretary things while still staying underwater! ...No? Why not? We could build a smaller one!"
+    },
+    "touch_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/108020/touch_ex.ogg",
+      "line": "You've been tugging my cheeks this whole time! Time for some payback! Huh? You're not even trying to get away? That just makes it look like I've lost!"
+    },
+    "touch2_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/108020/touch2_ex.ogg",
+      "line": "Ehehe~ I've memorized every last word. Now, time to make the Commander blush~♪"
     }
   },
   "108021": {
@@ -60282,6 +60670,10 @@
       "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/206070/feeling5.ogg",
       "line": "How should I address the Commander then? Lord Commander? I'm sure my Elders have much more intimate ways of address... Ugh, I can't believe I sabotaged myself from the start, even though I'd like to have a closer relationship... Maybe I should try a different approach, like a date or something...?"
     },
+    "headtouch": {
+      "link": null,
+      "line": "When you pat me, I can really feel your approval... Heehee."
+    },
     "home": {
       "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/206070/home.ogg",
       "line": "You did a great job, Commander. Please call for me if there's anything I can do to lighten your load."
@@ -60369,6 +60761,10 @@
     "feeling5_ex": {
       "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/206070/feeling5_ex.ogg",
       "line": "Commander, did you need me? I know you didn't call for me, but I could just feel it. As our hearts are now connected, I heard your desires upon the wind... Oh, m-my apologies for getting worked up on my own... Umm... love you, my dear."
+    },
+    "headtouch_ex": {
+      "link": null,
+      "line": "Can you pet my ears, too... please?"
     },
     "home_ex": {
       "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/206070/home_ex.ogg",
@@ -60547,6 +60943,56 @@
     "unlock": {
       "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/206073/unlock.ogg",
       "line": "Good morning, Commander. Umm... I was excited to prepare a perfect breakfast for you, but I made some mistakes. Please wait a moment. I'll remake it in no time!"
+    }
+  },
+  "206074": {
+    "detail": {
+      "link": null,
+      "line": "My goal today is to win a prize that I can give to the Commander! But I don't even know the basic gameplay yet..."
+    },
+    "feeling5": {
+      "link": null,
+      "line": "I haven't won the prize yet... but if I can bring a smile to your face, then I would call that enough of a win... Heehee♡"
+    },
+    "headtouch": {
+      "link": null,
+      "line": "I'm not sad about losing to you. You're so amazing that I've always been proud of you!"
+    },
+    "home": {
+      "link": null,
+      "line": "Your drink and towel are ready, Commander. Also... Can we keep playing the two-player mode? I'll do my best not to make it harder for you!"
+    },
+    "login": {
+      "link": null,
+      "line": "Commander, for our \"arcade date\" today... Umm, would it be okay if we started with the easiest game? If we went immediately to something like a dance rhythm game and I tripped over myself, it would be quite embarrassing..."
+    },
+    "main1": {
+      "link": null,
+      "line": "So for this dancing machine, you just have to step on the arrows in time with the notes, right? Oww! Did I bump into you? I'm sorry! It's hard to keep my distance!"
+    },
+    "main2": {
+      "link": null,
+      "line": "Commander, they have a photo booth over there... Sh-shall we take a picture together?"
+    },
+    "main3": {
+      "link": null,
+      "line": "Since you told me to... I'll try riding it, okay? Is this the right pose? ...Hyah?! The game started out of nowhere... Commander, help meee!"
+    },
+    "touch": {
+      "link": null,
+      "line": "Oh, you were just helping me collect coins? You snuck up behind me so suddenly, it made me feel a little embarrassed..."
+    },
+    "touch2": {
+      "link": null,
+      "line": "Hyah! C-Commander, I promise I'm not hiding any coins there..."
+    },
+    "unlock": {
+      "link": null,
+      "line": "This outfit is meant to be... a \"change of pace\" for me? Well, we are on a date together... so I'll do my best to get used to it!"
+    },
+    "win_mvp": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/206074/win_mvp.ogg",
+      "line": "I cleared the level! Huh? Where did my prize tickets go...?"
     }
   },
   "206080": {
@@ -68463,6 +68909,42 @@
     "gift_prefer": {
       "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/301160/gift_prefer.ogg",
       "line": "Since you went out of your way to do all this for me, I suppose I shall accept this!"
+    },
+    "feeling5_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/301160/feeling5_ex.ogg",
+      "line": "Isn't my bow just adorable? You may have one, too! Now the fortune of Yukikaze the Great will always be by your side! Heheh."
+    },
+    "headtouch_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/301160/headtouch_ex.ogg",
+      "line": "Heheh... Hmm? I hope you don't think you can pet me however you please just because I give you special treatment! Gentler, now! ...There, yes, good. Just like that."
+    },
+    "home_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/301160/home_ex.ogg",
+      "line": "Allow Yukikaze the Great to examine you at once! ...Good, I am glad that you're not hurt. I will always protect you, Commander!"
+    },
+    "login_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/301160/login_ex.ogg",
+      "line": "Heheh. You've come for an audience with Yukikaze the Great on time today, I see. Your reward shall be... the opportunity to play with me! ...What? You need to work first? You're such a handful. In that case, I will help you complete your work!"
+    },
+    "main6_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/301160/main6_ex.ogg",
+      "line": "I am in a good mood, so I've come to see if I can help you with... Hmm? You don't need my help? Hmph! See if I care!"
+    },
+    "main7_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/301160/main7_ex.ogg",
+      "line": "Do you want to share in Yukikaze the Great's good fortune? Hahahah! Don't be shy!"
+    },
+    "main8_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/301160/main8_ex.ogg",
+      "line": "Commander, rely on me more! Hahahah! Yes, give all of your work to me, just like... Wait, ALL of it?! That's not how I meant it!"
+    },
+    "touch_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/301160/touch_ex.ogg",
+      "line": "Is it FINALLY time for us to play? You've kept me waiting far too long! Let's go!"
+    },
+    "touch2_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/301160/touch2_ex.ogg",
+      "line": "Y-Yukikaze the Great can handle this just fine! So... Whoa, y-you're still going?!"
     }
   },
   "301161": {
@@ -136209,6 +136691,10 @@
       "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/603020/feeling5.ogg",
       "line": "Commander, after all this time together, you should already know what I'm thinking before I even open my mouth. Hehe, so who am I thinking about right now? Of course it's you, Commander, that's too easy. Hehehe♪"
     },
+    "headtouch": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/603020/headtouch.ogg",
+      "line": "Heehee~♪ Being treated like this feels rather refreshing, actually. I don't mind it at all~"
+    },
     "home": {
       "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/603020/home.ogg",
       "line": "An exhausting mission, was it? Why not relax with a glass of wine?"
@@ -136284,6 +136770,42 @@
     "gift_prefer": {
       "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/603020/gift_prefer.ogg",
       "line": "Did you prepare this just for me? Grazie! I'll keep it well cared for."
+    },
+    "feeling5_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/603020/feeling5_ex.ogg",
+      "line": "What a spoiled brat~♪ I love you. Yes, I love you more than anyone else. Heehee~ it's always nice to be the mature big sister, but... it's also not bad to be more true to my feelings every once in a while~♪"
+    },
+    "headtouch_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/603020/headtouch_ex.ogg",
+      "line": "Heehee~♪ Feel free to pat me more, Commander~♪"
+    },
+    "home_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/603020/home_ex.ogg",
+      "line": "I've prepared another glass of celebratory wine for you. Yes, I'll be right here, so take your time and savor it."
+    },
+    "login_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/603020/login_ex.ogg",
+      "line": "Welcome back, Commander. Which task will you tackle first today? ...Of course, you could always give me a little attention first."
+    },
+    "main4_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/603020/main4_ex.ogg",
+      "line": "Hey, have you decided what to wear for our date tonight? If not, leave it to me. I know what suits you best~♪"
+    },
+    "main5_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/603020/main5_ex.ogg",
+      "line": "My sword, my hair ornament, or my demeanor... I wonder what you like best about me, Commander? Though, it'd also please me if you simply said \"everything\"~♪"
+    },
+    "main6_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/603020/main6_ex.ogg",
+      "line": "You've done a great job today. As a reward... Heehee, should I give you a big hug?"
+    },
+    "touch_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/603020/touch_ex.ogg",
+      "line": "Does this mean... you want something from me too~? ♡"
+    },
+    "touch2_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/603020/touch2_ex.ogg",
+      "line": "Ahhn~♡ Ehehe, now you've done it. Since you started it, no matter what I do with you afterwards... you'd better just take it all, hm?"
     }
   },
   "603021": {
@@ -136366,6 +136888,10 @@
       "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/603030/feeling5.ogg",
       "line": "Because you're so kind, I worry about you too, just like with Zara. But... because of your kindness, we also know that we can entrust you with our futures."
     },
+    "headtouch": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/603030/headtouch.ogg",
+      "line": "I spent all that time styling my hair nice and pretty, and look what you've done~ Now then, can I count on you to fix it up for me?"
+    },
     "home": {
       "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/603030/home.ogg",
       "line": "Welcome back, Commander. Bring back any juicy gossip for me?"
@@ -136441,6 +136967,46 @@
     "gift_prefer": {
       "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/603030/gift_prefer.ogg",
       "line": "Grazie. You have good taste – I'd be happy to take this off your hands."
+    },
+    "detail_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/603030/detail_ex.ogg",
+      "line": "You've been staring at me this whole time, haven't you? Heehee~♡ Since we've made a contract, the privilege of inspecting me from head to toe is yours alone, is it not?"
+    },
+    "feeling5_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/603030/feeling5_ex.ogg",
+      "line": "I love the side of you that's kind and considerate, as well as the side that keeps pushing forward even when you're tired... But, you have to ask me for permission before overexerting yourself. It's also a part of our contract, after all~♡"
+    },
+    "headtouch_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/603030/headtouch_ex.ogg",
+      "line": "Commander, did the scent of my hair linger on your fingertips? Heehee~ you'd better not go and wash it off right away~♡"
+    },
+    "home_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/603030/home_ex.ogg",
+      "line": "Trying to get back to work as soon as you return? Not on my watch. At least for now, your duty is to stay by my side, understand? It's a contractual obligation~"
+    },
+    "login_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/603030/login_ex.ogg",
+      "line": "You sure took your sweet time, Commander~ Isn't making me wait this long a serious violation of the spirit of our contract? Heehee~♡ ...I'm sure you're prepared to receive your special \"education,\" yes?"
+    },
+    "main4_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/603030/main4_ex.ogg",
+      "line": "...Mmfhah~♡ Commander's scent has completely seeped into my cape..."
+    },
+    "main5_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/603030/main5_ex.ogg",
+      "line": "Zara told me that giving people a lap pillow is the best way of making them feel safe. Maybe we should give it a try~♪ Come on, Commander, want to lie down?"
+    },
+    "main6_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/603030/main6_ex.ogg",
+      "line": "I'll be in charge of all your plans today. Your daytime duties, our nighttime plans... you'll spend every moment under my watchful eye~♡"
+    },
+    "touch_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/603030/touch_ex.ogg",
+      "line": "Should I take off my cape right now~? ♡"
+    },
+    "touch2_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/603030/touch2_ex.ogg",
+      "line": "Oh my, you're getting pretty worked up, aren't you? ...It's too late to turn back now~♡"
     }
   },
   "603031": {
@@ -151862,6 +152428,293 @@
       "line": "Is this for me...? Yay♪"
     }
   },
+  "801100": {
+    "battle": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/801100/battle.ogg",
+      "line": "The battle to protect all that is romantic has begun!"
+    },
+    "couple_encourage1": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/801100/couple_encourage1.ogg",
+      "line": "I'll do it right this time! ...I mean it!",
+      "type": 0,
+      "list": [
+        80107
+      ],
+      "count": 1
+    },
+    "couple_encourage2": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/801100/couple_encourage2.ogg",
+      "line": "The Le Fantasque class's elegant strength is peerless!",
+      "type": 0,
+      "list": [
+        90111
+      ],
+      "count": 1
+    },
+    "couple_encourage3": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/801100/couple_encourage3.ogg",
+      "line": "Show them just how formidable my little sisters are!",
+      "type": 0,
+      "list": [
+        80101,
+        90113,
+        90114
+      ],
+      "count": 1
+    },
+    "detail": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/801100/detail.ogg",
+      "line": "Welcome to Dash of Romance Publishing! We only handle love stories. Now, my Hero, what kind of wild, heart-pounding romance are you looking for today? Make any request, and I'll write just the thing for you."
+    },
+    "expedition": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/801100/expedition.ogg",
+      "line": "A warm welcome soothes the heart! Let's go see the girls who just returned."
+    },
+    "feeling1": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/801100/feeling1.ogg",
+      "line": "I'd love to go on a date with you today, my Hero, but you're just far too busy for me... No, it's okay~ I'll be here with you. Even if you neglect me at the moment, you'll always be in my heart..."
+    },
+    "feeling2": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/801100/feeling2.ogg",
+      "line": "The way you look when you're working hard practically begs for the perfect theme... Oh, I know! \"Yet again, the Commander makes my heart skip a beat without even trying!\" Hm? You think it's too direct? But my love for you is as direct as can be, my Hero."
+    },
+    "feeling3": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/801100/feeling3.ogg",
+      "line": "Oh, no! Emergency romance alert! A dangerous individual who captivates my attention is fast approaching! I'll have to place you under arrest, my Hero!"
+    },
+    "feeling4": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/801100/feeling4.ogg",
+      "line": "What a strange feeling! I want to tell you earnestly how I love you, but just one four-letter word isn't enough to convey my feelings! Hmm... How am I meant to capture what's truly in my heart?"
+    },
+    "feeling5": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/801100/feeling5.ogg",
+      "line": "Being with you at all times of day was just for this moment, so that I could be closer to you... Goodness, I can't wait another moment! Now is the time! I must be your bride right this second!"
+    },
+    "headtouch": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/801100/headtouch.ogg",
+      "line": "Suddenly, my heart is racing. It's like... a bunny, hopping all around!"
+    },
+    "home": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/801100/home.ogg",
+      "line": "One delicate girl waits in the sea breeze for her beloved... Isn't that captivating? I can feel my inspiration surging!"
+    },
+    "hp_warning": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/801100/hp_warning.ogg",
+      "line": "This would hurt a thousand times more if my Hero was the one getting wounded... I won't retreat, not now!"
+    },
+    "login": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/801100/login.ogg",
+      "line": "I was agonizing over how to make today's encounter scene perfect, but as soon as you appeared, all of the scenarios I'd thought of just slipped away! Could it be that... everything involving you is inherently romantic to me?"
+    },
+    "lose": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/801100/lose.ogg",
+      "line": "Life is all about falling seven times and getting back up eight times. Don't worry! I'll be there with you while you work your hardest, my Hero!"
+    },
+    "mail": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/801100/mail.ogg",
+      "line": "New mail has arrived! Could it be an invitation to a book-sharing event? Or feedback from readers? Let's open it together and see!"
+    },
+    "main1": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/801100/main1.ogg",
+      "line": "My pen looks rather unique? That's because it's my transformation wand~! When I'm writing, I'm a creator; when I'm revising something, I'm a director; and when I'm composing a story about you... I'm the happiest girl in the world!"
+    },
+    "main2": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/801100/main2.ogg",
+      "line": "The way you address your beloved is different all around the world, right? Mon amour, anata, my darling – well, whatever the name might be, the person in my heart will always be you."
+    },
+    "main3": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/801100/main3.ogg",
+      "line": "...Oh! I just had a flash of inspiration, and... ugh, it's gone again... Well, whatever! Whenever I'm with you, the inspiration just keeps on flowing!"
+    },
+    "main4": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/801100/main4.ogg",
+      "line": "I wanted to look cool in front of my little sisters and proudly proclaim, \"Just leave it to your big sis!\" But the moment I spun around, I stepped on the ribbon on my dress... Ugh, I'm just not cut out for it after all..."
+    },
+    "mission": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/801100/mission.ogg",
+      "line": "Your work is almost done! May I help? Hehe, having company can make you feel better!"
+    },
+    "mission_complete": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/801100/mission_complete.ogg",
+      "line": "All missions completed, and with elegance! Hehe, everything is perfectly organized... There's a sense of romance in the peace of mind that comes with that."
+    },
+    "profile": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/801100/profile.ogg",
+      "line": "I am Le Fantasque, the director of Dash of Romance Publishing! Hehe, just between you and me, I'm planning a special exposition called Commander's Romantiverse! It's full of every romantic moment we've shared, and I promise, it's for your eyes only."
+    },
+    "propose": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/801100/propose.ogg",
+      "line": "It's finally time! My dream is coming true! ...I'll muster my courage to ask you the same thing: my Hero, may Le Fantasque have the honor and privilege of making you happy?"
+    },
+    "skill": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/801100/skill.ogg",
+      "line": "It's time for the big climax!"
+    },
+    "touch": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/801100/touch.ogg",
+      "line": "Did you notice? You've been the only thing on my mind for a while...♡"
+    },
+    "touch2": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/801100/touch2.ogg",
+      "line": "Mmm... This is a good way to express romantic feelings♡"
+    },
+    "unlock": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/801100/unlock.ogg",
+      "line": "Lighting, check. Distance, check. Expression, check... Everything is perfect for the most romantic moment of my story. Come, my Hero! The next big romance will be penned by you and me, so get ready♡"
+    },
+    "upgrade": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/801100/upgrade.ogg",
+      "line": "Never-ending fun and heart-pounding moments! I feel a little closer to you now, my Hero."
+    },
+    "win_mvp": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/801100/win_mvp.ogg",
+      "line": "The villains beat a hasty retreat, while Le Fantasque and her Hero found their happy ending – Pretty good story, huh?"
+    },
+    "gift_prefer": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/801100/gift_prefer.ogg",
+      "line": "What a romantic choice! You have wonderful taste, my Hero."
+    },
+    "detail_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/801100/detail_ex.ogg",
+      "line": "We've expanded our productions lately! We have books, movies, events, and more! But the most special of all... is the Commander's Romantiverse exhibition! There are just too many stories I want to share with you, my Hero♡"
+    },
+    "feeling5_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/801100/feeling5_ex.ogg",
+      "line": "I used to go around telling everyone I wanted to be your bride... Just remembering it embarrasses me to death! Your charms are no fair, my Hero!"
+    },
+    "headtouch_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/801100/headtouch_ex.ogg",
+      "line": "Hmm... I wanted to talk about something serious, but the moment you touched me... every thought in my mind was replaced with pure love♡"
+    },
+    "home_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/801100/home_ex.ogg",
+      "line": "Thank you for your hard work, my Hero! Huuug! I wanted to hold myself back so I could tell you how gallant you were during that battle, but I couldn't stop myself! I just HAD to hug you!"
+    },
+    "login_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/801100/login_ex.ogg",
+      "line": "Oh, wonderful, I finally get to see my Hero again... Ah. I didn't mean to say that out loud... Well, there's no un-saying it. I'll just confess – I missed you soooo much♡"
+    },
+    "main5_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/801100/main5_ex.ogg",
+      "line": "Gosh, you're just too much! Your radiance is too dazzling! Do you even know how hard you make my heart pound?"
+    },
+    "main6_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/801100/main6_ex.ogg",
+      "line": "Le Terrible and the others tell me that I tend to mess up exactly when it matters most... Even a dignified big sister like me struggles to balance the charisma of a producer and the innocent heart of a maiden. It's like seeing past, present, and future all at once!"
+    },
+    "main7_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/801100/main7_ex.ogg",
+      "line": "I love curling up in your arms! Nuzzle, nuzzle!~"
+    },
+    "main8_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/801100/main8_ex.ogg",
+      "line": "Romance doesn't always need meticulous planning. As long as you come to me and stay by my side... that's most romantic to me."
+    },
+    "touch_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/801100/touch_ex.ogg",
+      "line": "Let's trade good feelings today! You hug me, and I'll kiss you... Oh! The other way around is just fine, too~"
+    },
+    "touch2_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/801100/touch2_ex.ogg",
+      "line": "H-how strange... I usually have so much to say, so why am I feeling so blank now...?"
+    },
+    "win_mvp_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/801100/win_mvp_ex.ogg",
+      "line": "MVP secured! Today wasn't about raw firepower or luck, but the determination to keep you safe, my Hero."
+    }
+  },
+  "801101": {
+    "feeling5": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/801101/feeling5.ogg",
+      "line": "If romance is a miracle, then that makes you a miracle too, my Hero! Even without glass slippers or a fancy dress, I can still come to you and find happiness."
+    },
+    "headtouch": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/801101/headtouch.ogg",
+      "line": "I put on these cat ears just for this moment~ Aren't they so soft and fuzzy?"
+    },
+    "home": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/801101/home.ogg",
+      "line": "Welcome back, my Hero~♪ Err, I mean, umm... Welcome to this humble maid's romantic tale~♪"
+    },
+    "login": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/801101/login.ogg",
+      "line": "Our encounter may not have been perfect, but it's okay! I'm certain that our love story will grow to be even more brilliant and heart-pounding!"
+    },
+    "main1": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/801101/main1.ogg",
+      "line": "While I was cleaning, an idea struck... Wouldn't it be more romantic if the maid was in love with her Hero before they even met? Wait, that's it! Now THIS is good!"
+    },
+    "main2": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/801101/main2.ogg",
+      "line": "First impressions are important, you know. The maid's first encounter with her Hero is the opening to the entire love story!"
+    },
+    "main3": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/801101/main3.ogg",
+      "line": "\"A devoted older sister, the maid works tirelessly, doing chore after chore for the sake of her little sisters...\" That was the backstory I wanted, but my sisters said it made no sense... *sniffle*"
+    },
+    "main4": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/801101/main4.ogg",
+      "line": "Scrub, scrub, scrub♪ Now the stage is set for our romantic encounter!"
+    },
+    "touch": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/801101/touch.ogg",
+      "line": "You're coming so close... Surely you're not just checking on my work, are you?"
+    },
+    "touch2": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/801101/touch2.ogg",
+      "line": "Unable to hold it in any longer, the Hero approaches the maid, and... Hyah?!♡"
+    },
+    "unlock": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/801101/unlock.ogg",
+      "line": "Today, Le Fantasque experiences another life! A toiling maid by day, but by night, she meets... Hey, Hero! Why are you here so early? My perfect romantic encounter wasn't supposed to happen just yet..."
+    }
+  },
+  "801102": {
+    "feeling5": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/801102/feeling5.ogg",
+      "line": "Waking up together in the morning, dozing off together in the afternoon, and cuddling by your side again at night... This kind of life is the ultimate romance for me."
+    },
+    "headtouch": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/801102/headtouch.ogg",
+      "line": "Mmm~ My sweets have stolen your heart, haven't they?"
+    },
+    "home": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/801102/home.ogg",
+      "line": "You worked so hard today, my Hero. Hehe, you must be hungry. Order anything you want, and I will satisfy... So be honest with what you want♡"
+    },
+    "login": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/801102/login.ogg",
+      "line": "Open wide~ This is to commemorate our happily ever after together. Happiness is something you should savor one bite at a time, just like sweets."
+    },
+    "main1": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/801102/main1.ogg",
+      "line": "I've fed you so many snacks... Are you thirsty? Wait here while I open the wine for us."
+    },
+    "main2": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/801102/main2.ogg",
+      "line": "I polished the table to a perfect shine! If I'm going to play a maid, then I'd like to do my job right!"
+    },
+    "main3": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/801102/main3.ogg",
+      "line": "Hm? My Hero, there are crumbs on your mouth. Let me clean that up... *lick*"
+    },
+    "main4": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/801102/main4.ogg",
+      "line": "If I wrote a romance themed around sweets... Goodness, there's so much room for imagination there...♡"
+    },
+    "touch": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/801102/touch.ogg",
+      "line": "Is it your time to feed me now? Yay! I'll enjoy every last bite... *munch*♡"
+    },
+    "touch2": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/801102/touch2.ogg",
+      "line": "I'm getting all soft and sticky, just like my snacks..."
+    },
+    "unlock": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/801102/unlock.ogg",
+      "line": "Stories always end with \"happily ever after,\" but I think the future they're omitting is the most important part. My Hero, let's write the story of our future together!"
+    }
+  },
   "802010": {
     "battle": {
       "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/802010/battle.ogg",
@@ -152260,6 +153113,10 @@
       "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/802020/feeling5.ogg",
       "line": "Commander... The more burdens I bear, the more I cannot allow myself to rest. That's why, for a little bit... just for a little bit... would you lend me your shoulder?"
     },
+    "headtouch": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/802020/headtouch.ogg",
+      "line": "My heart is calm at last. I thank you, Commander."
+    },
     "home": {
       "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/802020/home.ogg",
       "line": "The flames of war have yet to be extinguished. It's time to redouble our efforts."
@@ -152339,6 +153196,14 @@
     "detail_ex": {
       "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/802020/detail_ex.ogg",
       "line": "In comparison to someone like me, Cardinal Richelieu... is a true saintess. N-no, I'm not jealous at all."
+    },
+    "feeling5_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/802020/feeling5_ex.ogg",
+      "line": "Before I even realized, I started leaning on your kindness whenever my heart hung heavy with the weight of it all... And I do believe I might be asking for too much even now. Still, all I want is to share these scarce moments of peace and joy with you. Why, you're the one person I trust the most in this whole world."
+    },
+    "headtouch_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/802020/headtouch_ex.ogg",
+      "line": "If... you'd allow me to ask for one thing... I would love to bask in your sweet presence just a moment longer."
     },
     "home_ex": {
       "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/802020/home_ex.ogg",
@@ -152451,6 +153316,48 @@
     "unlock": {
       "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/802022/unlock.ogg",
       "line": "Oh, Commander, would you like to release a lantern? I hear they're a way to send wishes into the heavens above... May our Lord bless our companions and bring peace and joy to all."
+    }
+  },
+  "802023": {
+    "feeling5": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/802023/feeling5.ogg",
+      "line": "The love brought forth by this \"performance\" is no \"magic\" trick. It is the very beat of our hearts syncing as our gazes meet. If this love in my heart is truly a revelation from Heavens, I will embrace and nurture it with my whole being."
+    },
+    "headtouch": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/802023/headtouch.ogg",
+      "line": "I must look very nervous to worry you... But I'm fine. I can do this."
+    },
+    "home": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/802023/home.ogg",
+      "line": "May Heaven watch over today's practice... and may the power of \"magic\" aid me... Ah, Commander, you're here? I'm not quite– Phew... Alright, I'll try to do my very best, so please give me your advice during today's session, Commander!"
+    },
+    "login": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/802023/login.ogg",
+      "line": "Upon the Templar Knight's sword, I hereby declare – that I shall bring joy and peace to the Commander I have sworn to protect. So, umm... how was my performance just now? Was I able to bring a smile to your face?"
+    },
+    "main1": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/802023/main1.ogg",
+      "line": "Now, for my next move... Yes, I did it! No mistakes! Commander, did I dazzle you just now?"
+    },
+    "main2": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/802023/main2.ogg",
+      "line": "This outfit suits me well, you say? Yes, having your encouragement makes me feel I can face whatever comes my way."
+    },
+    "main3": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/802023/main3.ogg",
+      "line": "About just now... It seems I'm still not fully committed to the act. Commander, could you assist me with one more drill?"
+    },
+    "touch": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/802023/touch.ogg",
+      "line": "Th-this will help me? Thank you for your guidance."
+    },
+    "touch2": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/802023/touch2.ogg",
+      "line": "W-wait, please! I can't keep my balance like this!"
+    },
+    "unlock": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/802023/unlock.ogg",
+      "line": "According to Guichen, this \"performance\" is a grand magic ritual to bind us close together and make love bloom... Ahem! F-forgive me! I've said too much! Let's continue with the practice!"
     }
   },
   "802030": {
@@ -152990,6 +153897,216 @@
     "unlock": {
       "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/802041/unlock.ogg",
       "line": "Commander, this is where we'll be praying today. Nobody can disturb us here... You already know what to do, I'm sure?"
+    }
+  },
+  "802050": {
+    "battle": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/802050/battle.ogg",
+      "line": "Distractions pruned. Ready for battle."
+    },
+    "couple_encourage1": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/802050/couple_encourage1.ogg",
+      "line": "I'm not sure if you and I have the same taste in music...",
+      "type": 0,
+      "list": [
+        90202
+      ],
+      "count": 1
+    },
+    "couple_encourage2": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/802050/couple_encourage2.ogg",
+      "line": "What masterful technique you display.",
+      "type": 0,
+      "list": [
+        90201
+      ],
+      "count": 1
+    },
+    "detail": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/802050/detail.ogg",
+      "line": "Emotions can be pruned in many ways. Trimming away distracting thoughts can boost work efficiency, while exhausting an opponent's fighting spirit can break their morale and coordination. However, these are only temporary – never let your guard down."
+    },
+    "expedition": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/802050/expedition.ogg",
+      "line": "The commission team has brought back bountiful supplies, but I'm struggling over how to organize it all. Could you come and help me?"
+    },
+    "feeling1": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/802050/feeling1.ogg",
+      "line": "I'm busy with work, so please don't speak to me."
+    },
+    "feeling2": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/802050/feeling2.ogg",
+      "line": "I love gardening. When I'm with lovely flowers, I don't have to overthink things. I can simply focus on protecting their beauty."
+    },
+    "feeling3": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/802050/feeling3.ogg",
+      "line": "Vibrant or elegant, loud or subtle, flowers' beauty comes in many forms. Commander... What flowers do you prefer?"
+    },
+    "feeling4": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/802050/feeling4.ogg",
+      "line": "You say I smell like flowers...? Th-thank you. But how did you manage to catch the scent? Were we that close...?"
+    },
+    "feeling5": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/802050/feeling5.ogg",
+      "line": "Lately, even when I'm working, I find myself distracted by the urge to look at you... The feeling keeps coming back, no matter how much I prune it. Do you think I've fallen ill with something?"
+    },
+    "headtouch": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/802050/headtouch.ogg",
+      "line": "Mm... Commander, this is only distracting me further."
+    },
+    "home": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/802050/home.ogg",
+      "line": "Are you feeling peckish, Commander? I have some nutritional bars I can share... Yes, this is how I have my lunch. It's very convenient."
+    },
+    "hp_warning": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/802050/hp_warning.ogg",
+      "line": "Assess the situation... calmly, now!"
+    },
+    "login": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/802050/login.ogg",
+      "line": "You don't look fully awake yet. Why don't I prune that drowsiness for you?"
+    },
+    "lose": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/802050/lose.ogg",
+      "line": "My mind is too full of distractions..."
+    },
+    "mail": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/802050/mail.ogg",
+      "line": "There's a letter for you. You'd better hide it quickly – pruning away my curiosity is troublesome..."
+    },
+    "main1": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/802050/main1.ogg",
+      "line": "If I get hungry while working, I could simply prune away the feeling of hunger... Huh? You think that's a bad idea?"
+    },
+    "main2": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/802050/main2.ogg",
+      "line": "Commander, let's read this book of jokes together. Not funny? But this one's supposed to be a classic... Pfft, hahahaha... I'm sorry. I can't help but laugh when I see that one... Haha!"
+    },
+    "main3": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/802050/main3.ogg",
+      "line": "Flowers ask for nothing in return for their beauty, but they can't defend themselves. I will happily lend my aid to protect such lovely, fragile things."
+    },
+    "mission": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/802050/mission.ogg",
+      "line": "There are new missions. Will you be clearing away weeds that threaten the world's proper function? Let me help."
+    },
+    "mission_complete": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/802050/mission_complete.ogg",
+      "line": "Mission accomplished. There's quite the reward, too... This could buy a hundred boxes of nutritional bars, couldn't it?"
+    },
+    "profile": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/802050/profile.ogg",
+      "line": "If the world is a garden, then I will be its gardener, tasked with its preserving its beauty. I must prune the thorns that would threaten its majesty, all while casting aside my own distractions."
+    },
+    "propose": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/802050/propose.ogg",
+      "line": "Slipping a ring onto my finger would have been enough... Why put together such an elaborate ceremony? Embarrassment is sprouting up inside me... but oddly, I don't want to prune this emotion."
+    },
+    "skill": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/802050/skill.ogg",
+      "line": "I'll whittle away their will to fight."
+    },
+    "touch": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/802050/touch.ogg",
+      "line": "Commander, I'm on duty right now. Please refrain from implanting any more distracting thoughts in my mind."
+    },
+    "touch2": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/802050/touch2.ogg",
+      "line": "Hm?! It seems I'll have to trim away some of your distracting thoughts..."
+    },
+    "unlock": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/802050/unlock.ogg",
+      "line": "Commander, Guardian of the Port... I've heard a lot about you. I am the Iris light cruiser Georges Leygues, and I am ready to clear the way for you to protect all the beauty of this world."
+    },
+    "upgrade": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/802050/upgrade.ogg",
+      "line": "Phew, I feel refreshed. I'll try not to be intoxicated by this feeling..."
+    },
+    "win_mvp": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/802050/win_mvp.ogg",
+      "line": "Phew... A good trimming makes me feel so much better."
+    },
+    "gift_prefer": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/802050/gift_prefer.ogg",
+      "line": "Oh, thank you! Where should I put it? There isn't much space at my place... Maybe I'll just carry it around with me."
+    },
+    "feeling5_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/802050/feeling5_ex.ogg",
+      "line": "Is this what \"love\" feels like? You can prune and prune, but it always grows back. Incredible... Maybe that's what makes it so special."
+    },
+    "headtouch_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/802050/headtouch_ex.ogg",
+      "line": "Mmh... Aah... Huh?! O-oh... Did I let my guard down a little too much?"
+    },
+    "home_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/802050/home_ex.ogg",
+      "line": "You brought me a flower? Thank you. I love it... It's in great condition, too. If I take good enough care of it, it'll be perfect for placing in your office in a few days."
+    },
+    "login_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/802050/login_ex.ogg",
+      "line": "That plant on the windowsill? I put it there. It smells nice, so I wanted to share it with you... I hope you like it."
+    },
+    "main4_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/802050/main4_ex.ogg",
+      "line": "What could the Commander be doing right now? Oh, I want to look... Okay, I'll take a quick peek, and then I'll buckle down on work!"
+    },
+    "main5_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/802050/main5_ex.ogg",
+      "line": "My thoughts keep drifting toward the Commander, but I don't want to prune them now... I'll just have to make up for this lack of productivity with overtime work."
+    },
+    "main6_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/802050/main6_ex.ogg",
+      "line": "The Commander just glanced at me... Thinking of inviting me to a date, maybe? Oh no, I'm so distracted now..."
+    },
+    "touch_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/802050/touch_ex.ogg",
+      "line": "I am currently on duty, but if you have any orders for me, I'll carry them out at once."
+    },
+    "touch2_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/802050/touch2_ex.ogg",
+      "line": "Mm?! Th-this time... I will forgive your distractions."
+    }
+  },
+  "802051": {
+    "feeling5": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/802051/feeling5.ogg",
+      "line": "Phew, now I'm satisfied... Goodness, is it already so late? It's almost time to return to my normal self. Just a moment, Commander... Ah?! Wh-what have I done to you?! I hope you don't hate me now... *sob*..."
+    },
+    "headtouch": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/802051/headtouch.ogg",
+      "line": "Hm? I'm perfectly calm right now. There's no need for concern...♡"
+    },
+    "home": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/802051/home.ogg",
+      "line": "You look low on energy. Perhaps you could use a refill? If you were to \"devour\" me... Hmm? Oh, I learned that phrase from a book I was reading. Why?"
+    },
+    "login": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/802051/login.ogg",
+      "line": "I've pruned any sense of shame in order to offer you better service, but it's been replaced by anticipation... Hmm, maybe I don't mind this one as much."
+    },
+    "main1": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/802051/main1.ogg",
+      "line": "I'll be sitting on you next, so you'd better get ready... Hmm? Of course, this is a necessary part of a massage."
+    },
+    "main2": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/802051/main2.ogg",
+      "line": "The manual says this is where my service is supposed to end. Hmm... But I think we can agree that we're just getting started...♡"
+    },
+    "main3": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/802051/main3.ogg",
+      "line": "Phew... I can't think of anything but how to satisfy you. This isn't a distraction, so there's no need to prune those thoughts... Yes, no need at all...♡"
+    },
+    "touch": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/802051/touch.ogg",
+      "line": "It seems you've developed some... distracting thoughts about me. Don't worry – instead of pruning them, today, I'll soothe them for you."
+    },
+    "touch2": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/802051/touch2.ogg",
+      "line": "Keep being disobedient, and you might just get \"devoured\"♡"
+    },
+    "unlock": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/802051/unlock.ogg",
+      "line": "I wanted to try being true to my feelings, so I changed into this bunny girl outfit... But since this is my first time doing something like this, strange thoughts keep hopping into my head... Maybe I should \"prune\" them after all?"
     }
   },
   "803010": {
@@ -154798,6 +155915,245 @@
     "unlock": {
       "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/805032/unlock.ogg",
       "line": "This one is Battleship Alsace – the Sacramental Blade, the Swordbearing Oni Protector of the Backwoods. One has awaited your arrival. *burp*... Um, pretend that didn't happen, Commander..."
+    }
+  },
+  "805040": {
+    "battle": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/805040/battle.ogg",
+      "line": "Heheh... Let the conquête begin!"
+    },
+    "couple_encourage1": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/805040/couple_encourage1.ogg",
+      "line": "May I see your collection after the battle?",
+      "type": 0,
+      "list": [
+        20516
+      ],
+      "count": 1
+    },
+    "couple_encourage2": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/805040/couple_encourage2.ogg",
+      "line": "Valiant warrior, charge into their ranks with me!",
+      "type": 0,
+      "list": [
+        80503
+      ],
+      "count": 1
+    },
+    "couple_encourage3": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/805040/couple_encourage3.ogg",
+      "line": "I came up with a new sand castle idea. Let's try building it later.",
+      "type": 0,
+      "list": [
+        99901
+      ],
+      "count": 1
+    },
+    "detail": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/805040/detail.ogg",
+      "line": "You are the finest Commandant, and I am the finest Conquérante. We have our own strengths and things to learn from each other. So let us move forward together, until all know our names."
+    },
+    "expedition": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/805040/expedition.ogg",
+      "line": "The commission fleet has returned right on schedule. Reliable logistics are the basis of any conquest."
+    },
+    "feeling1": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/805040/feeling1.ogg",
+      "line": "I suppose our partnership has effectively ended. I will remain your spear to wield, but do be careful where you aim."
+    },
+    "feeling2": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/805040/feeling2.ogg",
+      "line": "I understand why you chose me. You need not a sycophant who obeys your every order, but an equal partner who will challenge you when needs must. Isn't that right?"
+    },
+    "feeling3": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/805040/feeling3.ogg",
+      "line": "I've redrawn the war map for you, so please take it. Good information can cut casualties in half, and I'm sure a capable leader such as yourself can wield it even more effectively. I know your distaste for unnecessary sacrifice... as it's similar to mine."
+    },
+    "feeling4": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/805040/feeling4.ogg",
+      "line": "Commander, I'd like to leave routine decisions to you. Hmm... Even though I can manage split decisions on the battlefield, I always trip over trivial matters... It makes life a lot easier having you around."
+    },
+    "feeling5": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/805040/feeling5.ogg",
+      "line": "I understand the rarity – and danger – of people like me, who insist on being equal partners with you. However, you have always respected, understood, and supported me... Commander, la Conquérante will not let you down."
+    },
+    "headtouch": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/805040/headtouch.ogg",
+      "line": "Heheh, you're bold. I understand you only want to express a sense of closeness, so I'll generously let it slide... this time."
+    },
+    "home": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/805040/home.ogg",
+      "line": "Commander, I have prepared a combat report, a resource report, and an operational plan for our next steps. Which would you like to read first? Or... Heheh, would you prefer I explain them myself?"
+    },
+    "hp_warning": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/805040/hp_warning.ogg",
+      "line": "We're not the only ones in danger. Keep up the offensive!"
+    },
+    "login": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/805040/login.ogg",
+      "line": "Let's split today's workload down the middle and both do half. But if you're looking to add some excitement to your humdrum routine... Heheh, I'm more than happy to be a spectator."
+    },
+    "lose": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/805040/lose.ogg",
+      "line": "Ngh... Unfortunately, this battle ends in defeat. I will cover the rear, and you lead the fleet to support each other while they withdraw in an orderly fashion."
+    },
+    "mail": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/805040/mail.ogg",
+      "line": "A new message came for you. Whether it's an urgent military dispatch or an inappropriate greeting, I suggest you check it promptly."
+    },
+    "main1": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/805040/main1.ogg",
+      "line": "I always pay appropriate respect, no matter who I'm dealing with. As for how long that respect lasts... Heheh, I judge based on the circumstances."
+    },
+    "main2": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/805040/main2.ogg",
+      "line": "True elegance balances intimidation and order, like a pack of lions ready to fall upon their prey. Even the wind stays still in that moment."
+    },
+    "main3": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/805040/main3.ogg",
+      "line": "Coordinating outfits, choosing between tea and coffee, picking out gifts... All of these are harder than felling an entire army. An army reveals its own weaknesses to me, but these do not."
+    },
+    "main4": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/805040/main4.ogg",
+      "line": "Instead of fretting over my clothing, I'd rather spend that time triple-checking battle deployments... But most of the time, I end up doing both."
+    },
+    "mission": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/805040/mission.ogg",
+      "line": "New missions? Heheh... If they will expand the port's sphere of influence, then I will personally draft the plans and lead the operation myself."
+    },
+    "mission_complete": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/805040/mission_complete.ogg",
+      "line": "Spoils of war piling up in a warehouse are nothing more than shiny junk. Heheh... Think carefully about how to put them to good use."
+    },
+    "profile": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/805040/profile.ogg",
+      "line": "As subordinate, I will obey your commands. However, don't take this for granted. A positive relationship requires effort to maintain. Besides... Heheh, I don't intend to stand behind you forever."
+    },
+    "propose": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/805040/propose.ogg",
+      "line": "I have heard your oath loud and clear, Commander. In return, I vow to be your Conquérante – who will continue to fight, to achieve great feats, and to be a place to return to whenever you need me. This is what I bestow upon you... \"Amour.\""
+    },
+    "skill": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/805040/skill.ogg",
+      "line": "Perish under the might of la Conquérante!"
+    },
+    "touch": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/805040/touch.ogg",
+      "line": "Heheheh. Conquering me won't be that easy."
+    },
+    "touch2": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/805040/touch2.ogg",
+      "line": "*sigh*... Fine. Have it your way this time. But I'll get my revenge on you when the time is right... Heheh."
+    },
+    "unlock": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/805040/unlock.ogg",
+      "line": "I am Normandie, otherwise known as la Conquérante of the Holy Iris. Should you desire a spear to reshape a new order in your image, I am yours to wield. But if you prefer an equal collaborator... heheh, then I look forward to a pleasant working relationship."
+    },
+    "upgrade": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/805040/upgrade.ogg",
+      "line": "Individual capabilities are one thing, but we must not neglect the greater army's strength."
+    },
+    "win_mvp": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/805040/win_mvp.ogg",
+      "line": "Obliterating their military might is only the first step. Next... Heheh, we must discuss the seizure of their assets."
+    },
+    "gift_prefer": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/805040/gift_prefer.ogg",
+      "line": "A present? For me? Well, now I have to figure out how to return the favor."
+    },
+    "feeling5_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/805040/feeling5_ex.ogg",
+      "line": "Now that we've sworn our oath, I won't let you face everything alone. Whether it's victory or defeat, advance or retreat... Your future is mine, too."
+    },
+    "headtouch_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/805040/headtouch_ex.ogg",
+      "line": "Heheh... Fine by me. It's my turn now. Will you offer up your head willingly, or should we do this the hard way? Heheh."
+    },
+    "home_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/805040/home_ex.ogg",
+      "line": "I calculated the time of your return and came out to wait for you. Leave the rest of your work to me – and no acting tough. You're clearly exhausted. Go home and rest."
+    },
+    "login_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/805040/login_ex.ogg",
+      "line": "Welcome back. I've already taken care of a few things within my authority to handle. As for the remainder... Heheh, we'll just have to conquer it together."
+    },
+    "lose_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/805040/lose_ex.ogg",
+      "line": "Commander, I suggest using our reserve fleet to prepare an ambush along the way. Heheh... This defeat could be bait to lure out a chance for victory."
+    },
+    "main5_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/805040/main5_ex.ogg",
+      "line": "What to have for lunch IS a big question, but dinner is an even bigger one... Commander, I'll leave that to you again."
+    },
+    "main6_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/805040/main6_ex.ogg",
+      "line": "I admit, this popular new strategy game is addictive... Commander, what say we play a round after work?"
+    },
+    "main7_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/805040/main7_ex.ogg",
+      "line": "I bought a model castle, and I was thinking of placing it on the left side of the bookshelf, but it might look nice next to the lion statue on the right... What do you think? You'd better not say \"either way.\""
+    },
+    "main8_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/805040/main8_ex.ogg",
+      "line": "Commander, I need emergency aid! Ah... It isn't a military emergency – I just need your help picking out a dress for tonight's party..."
+    },
+    "touch2_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/805040/touch2_ex.ogg",
+      "line": "Mm... That's twice now, which means I owe you double. Heheh... It's too late to beg for mercy♡"
+    }
+  },
+  "805041": {
+    "detail": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/805041/detail.ogg",
+      "line": "You've gone to such lengths to understand me – to conquer me. Before long... you'll fall for my trap, dearest guest."
+    },
+    "feeling5": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/805041/feeling5.ogg",
+      "line": "Let's conquer each other to the fullest tonight... until we're all out of wine♡"
+    },
+    "home": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/805041/home.ogg",
+      "line": "Would you like another drink to celebrate your triumphant return? Heheh, go on, Commander."
+    },
+    "login": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/805041/login.ogg",
+      "line": "Dearest guest, what would you like to order tonight? Wine? Companionship? Or... Heheh, an opportunity to be conquered by me?"
+    },
+    "lose": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/805041/lose.ogg",
+      "line": "Why wouldn't you just yield? Next time, I won't be so gentle."
+    },
+    "main1": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/805041/main1.ogg",
+      "line": "Setting firm rules, then gradually ceding the initiative... Heheh, do you enjoy this sense of danger?"
+    },
+    "main2": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/805041/main2.ogg",
+      "line": "Conquer me, or be conquered by me... Which do you want, Commander? Heheh, if you're struggling to choose, then why don't we figure it out with a game?"
+    },
+    "main3": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/805041/main3.ogg",
+      "line": "I know a game that makes wine taste even better. Care to try it out?"
+    },
+    "main4": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/805041/main4.ogg",
+      "line": "What wine do I recommend? A-ahem... Well, I think you should just... go with what YOU like, dear guest."
+    },
+    "mission_complete": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/805041/mission_complete.ogg",
+      "line": "Neglected spoils are like spilled wine... Well, maybe it's not the best analogy. At least the wine we've spilled here may not go to waste..."
+    },
+    "touch": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/805041/touch.ogg",
+      "line": "Just by sitting here, I can conquer the whole bar. But what must I do to conquer YOU, Commander?"
+    },
+    "touch2": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/805041/touch2.ogg",
+      "line": "Heheheh...♡ So you're taking the initiative now? I look forward to what comes next♡"
+    },
+    "unlock": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/805041/unlock.ogg",
+      "line": "Commander, la Conquérante de la nuit greets you. Though I am serving as a waitress right now, it should've been quite clear who the true master of this establishment is from the moment I sat down... Heheh~♪"
     }
   },
   "806010": {
@@ -159044,6 +160400,412 @@
     "unlock": {
       "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/901141/unlock.ogg",
       "line": "Urgh... As a Chevalier, I simply cannot get used to wearing an outfit like this. But, if I tell myself it's for the Commander's sake... Alright! I shall complete today's sacred duties to the utmost of my abilities!"
+    }
+  },
+  "901150": {
+    "battle": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/901150/battle.ogg",
+      "line": "Let's get to work. Keep an eye out for valuables!"
+    },
+    "detail": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/901150/detail.ogg",
+      "line": "Whether seizing the enemy's valuables or safeguarding my client's interests, it all comes down to professionalism and skill. Of course, I've never lacked either."
+    },
+    "expedition": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/901150/expedition.ogg",
+      "line": "The commission team returned. Wanna go see what they brought back? I hope they snagged some valuables!"
+    },
+    "feeling1": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/901150/feeling1.ogg",
+      "line": "Commander... Lose all the money you want on bad deals, but don't ruin your reputation. There's no coming back from that."
+    },
+    "feeling2": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/901150/feeling2.ogg",
+      "line": "You've got a lot on your plate. Wanna delegate anything to me? Errands, escorts, more dangerous stuff... As long as my profit is guaranteed, I'll get the job done."
+    },
+    "feeling3": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/901150/feeling3.ogg",
+      "line": "Aah... It feels good to work with someone as reliable as you. I don't have to worry about when you'll up and betray me... Heheh, I'm complimenting you as a partner, okay?"
+    },
+    "feeling4": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/901150/feeling4.ogg",
+      "line": "Some people squander their windfall, while others tirelessly put their money to work. I happen to prefer the latter... Commander, are you capable of that?"
+    },
+    "feeling5": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/901150/feeling5.ogg",
+      "line": "If there's anything worth staking all I have on, it would be the person who's stayed by my side and never disappointed me... I mean you, of course. This isn't an impulsive gamble – I've put a lot of thought into it."
+    },
+    "headtouch": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/901150/headtouch.ogg",
+      "line": "Oh? Is this how you encourage your business partners? Heheh, fine by me!"
+    },
+    "home": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/901150/home.ogg",
+      "line": "Welcome back, Commander. I happened to be counting today's loot. I've set aside what we need to turn in and pulled our cut out of it... Keeping a clear accounting of things is the best way to maintain a partnership, after all."
+    },
+    "hp_warning": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/901150/hp_warning.ogg",
+      "line": "Tch! Don't go breaking the stuff I just looted!"
+    },
+    "login": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/901150/login.ogg",
+      "line": "Oh? Commander... Do you have work for me? Sure, just say the word. We're close enough to get the work done and leave the chat for later."
+    },
+    "lose": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/901150/lose.ogg",
+      "line": "Don't rush things. As long as we're still alive, we can turn things around."
+    },
+    "mail": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/901150/mail.ogg",
+      "line": "This is all private mail – no requests for me, as far as I can see. Am I that unknown? Oh... Wait, this is YOUR mail. No wonder! Hahaha!"
+    },
+    "main1": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/901150/main1.ogg",
+      "line": "Collaboration is all about mutual trust and compromise. If you consider me your partner, then I'll return the favor."
+    },
+    "main2": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/901150/main2.ogg",
+      "line": "With a privateering license, I can work for both my employer's benefit and my own, all above board. The profits I make go to fine wine, nice clothing, and the refined lifestyle I like, of course."
+    },
+    "main3": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/901150/main3.ogg",
+      "line": "Commander, I noticed you have a lot of liquid cash just sitting around. Why not let me handle it? Ahem... I'm not saying I'd take it for myself, but I can use it as capital to make your money grow. Care to hear more?"
+    },
+    "mission": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/901150/mission.ogg",
+      "line": "Commander, are you seriously planning to leave all this unfinished work to me? Let's see... Ngh, doesn't look very profitable."
+    },
+    "mission_complete": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/901150/mission_complete.ogg",
+      "line": "We finished up that mission, Commander. Let's see what rewards we've reaped. If they match the effort, then I'd call it a good deal!"
+    },
+    "profile": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/901150/profile.ogg",
+      "line": "I'm Cassard, a Vichya Dominion destroyer. Heheh, don't mistake me for some stubborn geezer obsessed with tradition and manners. I love the breeze on a ship's deck, the roar of cannon fire, and... the pleasure of plundering our enemies' coffers!"
+    },
+    "propose": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/901150/propose.ogg",
+      "line": "I've never been one to turn down money, fame, or plunder, but compared to you, all of these things just seem so... Ugh, how come I'm getting all tongue-tied now of all times... I-in any case, our fates and fortunes are bound from now on, so don't even think about letting go!"
+    },
+    "skill": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/901150/skill.ogg",
+      "line": "Hand over your valuables now♪"
+    },
+    "touch": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/901150/touch.ogg",
+      "line": "Commander, I don't take requests not covered by the contract... Pssh, I'm not that serious about it. Just tell me first next time, alright?"
+    },
+    "touch2": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/901150/touch2.ogg",
+      "line": "Huh?! C-Commander, I didn't know you were this bold..."
+    },
+    "unlock": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/901150/unlock.ogg",
+      "line": "Well hello there, Commander. My name is Cassard, and I will be your partner from now on. I've heard that you're reliable and well-tempered, and it seems the rumors are true. Here's to a fruitful partnership♪"
+    },
+    "upgrade": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/901150/upgrade.ogg",
+      "line": "Heheh. Don't worry, I'll make you a handsome return on your investment."
+    },
+    "win_mvp": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/901150/win_mvp.ogg",
+      "line": "Haha! Time to go check out the spoils."
+    },
+    "gift_prefer": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/901150/gift_prefer.ogg",
+      "line": "You've got good taste. This is exactly what I like – elegant, but substantial... I love it!"
+    },
+    "detail_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/901150/detail_ex.ogg",
+      "line": "I know the difference between simple business partners, personal friendships, and people who I can really trust... As for you? You're my beloved, so you're better than all of the above!"
+    },
+    "feeling5_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/901150/feeling5_ex.ogg",
+      "line": "Don't try to handle everything alone, okay? And don't you forget that I'm here for you, either. I'm going to help you shoulder your burdens and protect you from hardship. Because... I love you more than anybody, after all!"
+    },
+    "headtouch_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/901150/headtouch_ex.ogg",
+      "line": "Heheh, you're getting good at this... Since you're doing such a nice job, I'll let you touch me wherever you like."
+    },
+    "home_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/901150/home_ex.ogg",
+      "line": "Welcome back. Take a rest already, would you? I picked out a few things I thought you'd like from our loot, so I'll go get them for you now."
+    },
+    "login_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/901150/login_ex.ogg",
+      "line": "I've finished organizing today's work. Your admin tasks and pending missions are over here, so look over them when you can. If there's anything I can do, just leave it to me!"
+    },
+    "main4_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/901150/main4_ex.ogg",
+      "line": "Commander, I invested the money sitting idle in your funds in some profitable ventures, so sit back and look forward to counting your earnings!"
+    },
+    "main5_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/901150/main5_ex.ogg",
+      "line": "If anyone tries to make a move on you in front of me, money alone would not settle it. I'll show them how I do things!"
+    },
+    "main6_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/901150/main6_ex.ogg",
+      "line": "Great timing, Commander! I just got my hands on fine wine! It's a great vintage and the perfect color, so I knew it'd be a waste to let anyone else have it. This one's for you and me!"
+    },
+    "touch_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/901150/touch_ex.ogg",
+      "line": "Hmm? Pulling back after one little touch? Heheh, are you trying to bait me to touch you? Okay... I'd be happy to~"
+    },
+    "touch2_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/901150/touch2_ex.ogg",
+      "line": "Whoa?! A-another surprise attack... Hmph! Now it's my turn! You're not getting away this time!"
+    }
+  },
+  "901151": {
+    "detail": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/901151/detail.ogg",
+      "line": "I wanted to simmer down a little now that we're partners... but with things as they are, I might as well go all out!"
+    },
+    "feeling5": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/901151/feeling5.ogg",
+      "line": "We make the perfect team, don't we? To be honest, I only agreed to this because you're the legendary Commander. I wouldn't bother protecting anybody else."
+    },
+    "headtouch": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/901151/headtouch.ogg",
+      "line": "Huh?! There's no evidence here!"
+    },
+    "home": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/901151/home.ogg",
+      "line": "Commander, it's over! The venue is a mess, and we've got their accounting logs... Hahaha, this mission is a complete success!"
+    },
+    "login": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/901151/login.ogg",
+      "line": "Hahahah! Look how things are heating up now! While they're all having fun, go find evidence... Me? Heheh, I'll cause even more of a ruckus to help you sneak around!"
+    },
+    "main1": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/901151/main1.ogg",
+      "line": "Look at them now! They were so high and mighty before, but now, they're running from me like little chickens! Hahahah, this is the best!"
+    },
+    "main2": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/901151/main2.ogg",
+      "line": "You look for evidence, and I'll take care of anyone who might get in your way. Since I'm undertaking your request, I'll clear a path for you in style!"
+    },
+    "main3": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/901151/main3.ogg",
+      "line": "(Oooh! What a spectacle this has become! The Commander is having fun, too, so it's about time I fired away! Even if it's just a water gun... Heh.)"
+    },
+    "touch": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/901151/touch.ogg",
+      "line": "Crazy about my outfit? Well, I had to fit the location. Better I don't stand out if I'm infiltrating, right?"
+    },
+    "touch2": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/901151/touch2.ogg",
+      "line": "Whoa! Commander, now is NOT the time for that!"
+    },
+    "unlock": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/901151/unlock.ogg",
+      "line": "Take THIS! Hahahaha! How does it feel to be struck by a high-pressure water gun? ...Ah, Commander! Over here! Stay close to me, and I'll lead the charge!"
+    }
+  },
+  "901160": {
+    "battle": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/901160/battle.ogg",
+      "line": "Everybody, behind my shield!"
+    },
+    "couple_encourage1": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/901160/couple_encourage1.ogg",
+      "line": "W-would you like to join my order of knights?",
+      "type": 0,
+      "list": [
+        11201,
+        60112
+      ],
+      "count": 1
+    },
+    "detail": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/901160/detail.ogg",
+      "line": "Kind words can heal more than you think. When things are rough and you're hurting or anxious, the least I can do is help you feel a little more at ease, even if I can't solve all of your problems for you."
+    },
+    "expedition": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/901160/expedition.ogg",
+      "line": "Commander, the commission team just got home! I'll go stand by in the infirmary, so if anybody is wounded, bring them over ASAP!"
+    },
+    "feeling1": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/901160/feeling1.ogg",
+      "line": "Commander... Why are you so neglectful of your health? You need to do better."
+    },
+    "feeling2": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/901160/feeling2.ogg",
+      "line": "Commander, do you think adding some cushioning to my shield would work? With that, maybe it wouldn't hurt my hands when I have to block a powerful blow... Hmm. I'd better look into that."
+    },
+    "feeling3": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/901160/feeling3.ogg",
+      "line": "Umm, I know I'm not one to say anything deep... I just like to listen to people's troubles and try my best to console them. But for some reason, everyone says that they feel a lot better after talking to me. Some of them even say they feel... \"purified\"?"
+    },
+    "feeling4": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/901160/feeling4.ogg",
+      "line": "Inhale... and exhale. There you go! Keep your breathing steady, and tell me all of your worries... Things have been tough for you, I know. I'll be here to listen, so let it all out, okay?"
+    },
+    "feeling5": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/901160/feeling5.ogg",
+      "line": "If you're ever in danger, I will be there to protect you, even if I don't have a shield! S-so please... let me stay by your side, Commander! That's a knight's duty, after all!"
+    },
+    "headtouch": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/901160/headtouch.ogg",
+      "line": "Huh? Oh, you want to pat my head? I'll take my hat off... There. That should make it easier~"
+    },
+    "home": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/901160/home.ogg",
+      "line": "Welcome back, Commander! Sit down and rest for a while, and I'll get you water and a towel! Just stay there, okay? I'll wipe you down~"
+    },
+    "hp_warning": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/901160/hp_warning.ogg",
+      "line": "M-my shield! Oww, that hurts..."
+    },
+    "login": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/901160/login.ogg",
+      "line": "Whoa?! O-oh, it's just you... Phew. I was just looking into what I could do to raise my shield's defensive capabilities, so I didn't notice you coming in. Umm... Haha..."
+    },
+    "lose": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/901160/lose.ogg",
+      "line": "W-we should beat a hasty retreat! Let the injured go first while I hold them off!"
+    },
+    "mail": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/901160/mail.ogg",
+      "line": "Commander, may I help you sort your mail? If any of it gives you a headache, I'd be happy to help soothe you after you read it."
+    },
+    "main1": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/901160/main1.ogg",
+      "line": "Urgh... This armor is mostly for peace of mind, honestly. It still hurts when I get hit... Th-the shield is a lot more reliable, so I'd better reinforce it!"
+    },
+    "main2": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/901160/main2.ogg",
+      "line": "Commander, are you tired? Lie down in my lap and rest... There! Empty your mind, close your eyes, and relax... Sleep now, sleep tight... I'll be here~"
+    },
+    "main3": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/901160/main3.ogg",
+      "line": "People call me the \"Little Nursing Angel.\" Isn't that kind of an exaggeration? I-I'm just doing what I have to, so please don't keep calling me that..."
+    },
+    "mission": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/901160/mission.ogg",
+      "line": "You have missions to do, Commander. It's hard to relax when you have unfinished work... Get it done sooner rather than later, okay?"
+    },
+    "mission_complete": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/901160/mission_complete.ogg",
+      "line": "Commander! The mission is over, but you haven't gotten your rewards yet. Hehe, giving you reminders means I'm helping out, right?"
+    },
+    "profile": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/901160/profile.ogg",
+      "line": "Chevalier Paul of the Blueblossom Knights, reporting in. I spend most of my time in the infirmary tending to the wounded and keeping them company. If you get hurt, feel unwell, or just need somebody to sit with you quietly, call me any time!"
+    },
+    "propose": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/901160/propose.ogg",
+      "line": "Thank you for choosing me... When you're hurt, tired, scared, or just want to talk to someone... I'll always be there. I hope I can be your... very own little angel..."
+    },
+    "skill": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/901160/skill.ogg",
+      "line": "You won't be hurting anyone!"
+    },
+    "touch": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/901160/touch.ogg",
+      "line": "Hyah?! D-don't touch me in my vulnerable spots... It tickles. Pain isn't the only thing I'm sensitive to, you know..."
+    },
+    "touch2": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/901160/touch2.ogg",
+      "line": "Huh? What?! My physical defenses aren't working at all!"
+    },
+    "unlock": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/901160/unlock.ogg",
+      "line": "I-it's a pleasure to meet you, Commander. I am Chevalier Paul, a member of the Blueblossom Knights... While I do have a chivalric title, I'm honestly not much of a fighter... B-but if anybody does need support, I will rush to the vanguard with my shield at the ready!"
+    },
+    "upgrade": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/901160/upgrade.ogg",
+      "line": "My defense went up? Great! Now I can protect everyone even more!"
+    },
+    "win_mvp": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/901160/win_mvp.ogg",
+      "line": "Is anybody hurt? Oh, thank goodness..."
+    },
+    "gift_prefer": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/901160/gift_prefer.ogg",
+      "line": "Huh? Commander... You know what I like? I'm overjoyed!"
+    },
+    "detail_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/901160/detail_ex.ogg",
+      "line": "This shield is made from the strongest materials at port, AND I've added an expanding powerfield to it so I can protect even more people... Shield bash? I-is that a real technique?! Tell me more!"
+    },
+    "feeling5_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/901160/feeling5_ex.ogg",
+      "line": "Commander, hold your arms out for me... Huuug! Hehe, and now, mwah! How was that? Do you feel happy and healed? In that case... can you do the same for me?"
+    },
+    "headtouch_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/901160/headtouch_ex.ogg",
+      "line": "Hehe, so warm... No wonder everyone wants this when they feel down."
+    },
+    "home_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/901160/home_ex.ogg",
+      "line": "You're back! Come here... Okay, everything looks in order! Now for a hug... I mean, a close-up inspection!"
+    },
+    "login_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/901160/login_ex.ogg",
+      "line": "Commander, welcome back! Hehe, there's nowhere more relaxing than by your side. My shield feels stronger, too... I-I'm not just imagining it, am I?"
+    },
+    "main4_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/901160/main4_ex.ogg",
+      "line": "Commander, umm... Would you be willing to lead the Blueblossom Knights? We're the only members, so nobody can get mad if we do... stuff outside of our usual duties..."
+    },
+    "main5_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/901160/main5_ex.ogg",
+      "line": "Huh? You want me to hug you and give you headpats? Sure! There, there... Everything's okay... I'll baby you as much as you like~"
+    },
+    "main6_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/901160/main6_ex.ogg",
+      "line": "*sob*... I bumped my knee on the desk, Commander... Hyah?! I didn't think you'd hug me and stroke my hair... Huh? Where'd the pain go? I can't believe that worked!"
+    },
+    "touch_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/901160/touch_ex.ogg",
+      "line": "Hyah?! C-Commander, it really tickles when you touch me there..."
+    },
+    "touch2_ex": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/901160/touch2_ex.ogg",
+      "line": "Eep?! W-wait... Umm, let me take my armor off first..."
+    }
+  },
+  "901161": {
+    "feeling5": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/901161/feeling5.ogg",
+      "line": "May I serve you privately tonight, Commander? I'd like to hear your troubles and help ease your worries. That's all it would take to make me happy..."
+    },
+    "headtouch": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/901161/headtouch.ogg",
+      "line": "Whoa... D-do you always comfort people like this? Mmm... Honestly, it is nice..."
+    },
+    "home": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/901161/home.ogg",
+      "line": "Your legs must be getting numb by now, right? Hmm... Let me give you a massage! I have some basic medical knowledge, so I know that if I press here, it should help... How is it? Better at all?"
+    },
+    "login": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/901161/login.ogg",
+      "line": "There isn't much space here, but at least I can feel safe... If you're feeling as nervous as I am, then... y-you can hold on to me!"
+    },
+    "main1": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/901161/main1.ogg",
+      "line": "Commander, would you like something to drink? Umm, if you're just looking for a quiet place to relax, you're more than welcome here..."
+    },
+    "main2": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/901161/main2.ogg",
+      "line": "I learned how to make some relaxing drinks, and I prepared tea and hot towels to help with hangovers. Drinking too much is bad for your health, though, so I'd rather you relieved stress another way..."
+    },
+    "main3": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/901161/main3.ogg",
+      "line": "Ugh, if only I'd brought my shield... With that, I could... Huh? People don't use shields for this line of work? I-I'm sorry, maybe I'm overly reliant on it..."
+    },
+    "touch": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/901161/touch.ogg",
+      "line": "Phew... I didn't think I'd be the one getting comforted today. Thanks for making me feel better, Commander."
+    },
+    "touch2": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/901161/touch2.ogg",
+      "line": "Hyah?! D-do you think they heard me?!"
+    },
+    "unlock": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/901161/unlock.ogg",
+      "line": "W-welcome in... I came to work because I heard they were short-staffed, but this job is too hard for me. *sob*... Let me just hide down here and pretend I'm somewhere else for a while..."
     }
   },
   "902010": {
@@ -171246,6 +173008,12 @@
   "900563": {},
   "900564": {},
   "900565": {},
+  "900566": {},
+  "900567": {},
+  "900568": {},
+  "900569": {},
+  "900570": {},
+  "900571": {},
   "1101010": {
     "battle": {
       "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/1101010/battle.ogg",
@@ -182840,6 +184608,149 @@
     "gift_prefer": {
       "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/9705100/gift_prefer.ogg",
       "line": "A practical present. Comrade Commander, you have my thanks!"
+    }
+  },
+  "9705110": {
+    "battle": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/9705110/battle.ogg",
+      "line": "Now begins your trial."
+    },
+    "couple_encourage1": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/9705110/couple_encourage1.ogg",
+      "line": "Let's seize victory, the Black Sun way.",
+      "type": 0,
+      "list": [
+        970115,
+        970302,
+        970204
+      ],
+      "count": 1
+    },
+    "couple_encourage2": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/9705110/couple_encourage2.ogg",
+      "line": "Fight with me, until we can have true peace.",
+      "type": 0,
+      "list": [
+        970114
+      ],
+      "count": 1
+    },
+    "couple_encourage3": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/9705110/couple_encourage3.ogg",
+      "line": "Will we be trustworthy allies this time? Heehee.",
+      "type": 0,
+      "list": [
+        970504
+      ],
+      "count": 1
+    },
+    "detail": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/9705110/detail.ogg",
+      "line": "I brought a nice vintage from my collection. If you'd like to probe into a lady's secrets, at least join her for a drink first."
+    },
+    "expedition": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/9705110/expedition.ogg",
+      "line": "Among the expedition fleet's cargo is something that you and I both need. Go and get it, please."
+    },
+    "feeling1": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/9705110/feeling1.ogg",
+      "line": "I've moved your office, Commander. From now on, I'll manage both your work and your personal life~"
+    },
+    "feeling2": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/9705110/feeling2.ogg",
+      "line": "How does it feel to undergo METAmorphosis? Hmm... Not bad, I suppose. I can see better and reach further now. Results that used to take enormous sacrifice can now be obtained with a simple tipping of the scales. To be quite frank with you, I enjoy it!"
+    },
+    "feeling3": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/9705110/feeling3.ogg",
+      "line": "Compassion, integrity, uprightness... They're lovely words, but in the end, somebody has to do the dirty work for the sake of progress. Even if you offer to share the burden, I won't let you sully your hands, my brave and sweet Commander."
+    },
+    "feeling4": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/9705110/feeling4.ogg",
+      "line": "What a coincidence, bumping into you on the beach at this time. My meeting was cancelled at the last minute... Yours, too? Heehee! Then let's leave work aside for a while and relax a little. By the way, I'll be very sad if you refuse, so I guess you CAN'T refuse."
+    },
+    "feeling5": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/9705110/feeling5.ogg",
+      "line": "If this is the path you've chosen, then... Heehee. Don't look so surprised. The instant I saw you preparing something in secret, I stopped investigating you. I would gladly walk anywhere with you, even if I didn't know a thing about what's going to happen."
+    },
+    "headtouch": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/9705110/headtouch.ogg",
+      "line": "I happen to like this Black Sun diadem, so treat it with care, please."
+    },
+    "home": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/9705110/home.ogg",
+      "line": "As usual, it's time for a mission review. I'll play the baddies this time!"
+    },
+    "hp_warning": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/9705110/hp_warning.ogg",
+      "line": "All this noise is grating on me..."
+    },
+    "login": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/9705110/login.ogg",
+      "line": "Your office has changed a little bit since yesterday. If you haven't noticed yet, try to spot WHERE it's changed first."
+    },
+    "lose": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/9705110/lose.ogg",
+      "line": "This is a threat that cannot be ignored... Commander, I trust this isn't over yet?"
+    },
+    "mail": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/9705110/mail.ogg",
+      "line": "Your mail is here. Try to respond to all those girls who admire you, okay?"
+    },
+    "main1": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/9705110/main1.ogg",
+      "line": "The Black Sun is a symbol of judgment. Apart from that, it would make lovely mood lighting for banquets."
+    },
+    "main2": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/9705110/main2.ogg",
+      "line": "Interested in my sword? Well, allow me to sate your curiosity. Its power is derived not from the Black Sun, but from the \"Morning Star.\""
+    },
+    "main3": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/9705110/main3.ogg",
+      "line": "Commander, you're spacing out. Are you mesmerized by my new attire? Heehee, you're free to feel it, if you'd like."
+    },
+    "mission": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/9705110/mission.ogg",
+      "line": "We ought to divide this mission into two parts... I'll handle the paperwork over to the Tribunal, and the fighting part can be done by the Order. Easy stuff."
+    },
+    "mission_complete": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/9705110/mission_complete.ogg",
+      "line": "Your work is all done. Since there's so much time left over, why don't you come walk in the garden with me?"
+    },
+    "profile": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/9705110/profile.ogg",
+      "line": "Though I introduced myself as a Cardinal of the Order of the Black Sun, I am still the Clemenceau you know and love. Hmm... If you're really unsure, then why not come and see for yourself?"
+    },
+    "propose": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/9705110/propose.ogg",
+      "line": "An oath... So this was your secret plan. You know that I'm bad to my core, but you've still taken this next step... How could I possibly refuse you? Besides, this will let me do something bad more openly. Heehee!"
+    },
+    "skill": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/9705110/skill.ogg",
+      "line": "Judgment is come. There is no escape now."
+    },
+    "touch": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/9705110/touch.ogg",
+      "line": "What's wrong, my cute and cautious Commander? Trying to see if I've changed at all? Or are you just trying to get my attention?"
+    },
+    "touch2": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/9705110/touch2.ogg",
+      "line": "You ought to know that I'm an expert at turning these little offenses of yours into excuses for future retribution... Heehee, you've gotten awfully bold, Commander."
+    },
+    "unlock": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/9705110/unlock.ogg",
+      "line": "The Cardinal of the Order of the Black Sun stands before you. This is the first time I've met you in this manner... Oh, don't be worried or afraid. I am me, just the same as ever – the uncompleted third ship of the Richelieu class, Clemenceau of the Tribunal."
+    },
+    "upgrade": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/9705110/upgrade.ogg",
+      "line": "This might help me come up with even more... \"exciting\" judgments."
+    },
+    "win_mvp": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/9705110/win_mvp.ogg",
+      "line": "A well-executed trial comes with the weight of victory. Keep up the good work, everybody."
+    },
+    "gift_prefer": {
+      "link": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/audio/voiceline/9705110/gift_prefer.ogg",
+      "line": "You've gotten even better at making women happy, I see. Heehee!"
     }
   },
   "9706010": {
