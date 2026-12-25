@@ -659,6 +659,11 @@
     "name": "Overheating",
     "desc": "Increases the Volley DMG of the ship this gun is equipped to by 10.0%; after firing 2 Volleys, the next Volley will have its reload time increased by 30.0%. This effect will then reset."
   },
+  "61200": {
+    "id": 61200,
+    "name": "Takeoff and Landing Training",
+    "desc": "At the start of battle: increases the efficiency of all the equipper's aircraft by 5.0% (this effect does not stack; only the highest value is applied)."
+  },
   "60430": {
     "id": 60430,
     "name": "Embroidered Charm Pouch",

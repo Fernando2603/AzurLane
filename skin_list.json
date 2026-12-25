@@ -5198,6 +5198,31 @@
     "shipyard": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/skin/102331/shipyard.png"
   },
   {
+    "id": 102332,
+    "gid": 10233,
+    "name": "Fargo's Special Service",
+    "type": "Maid",
+    "desc": "Welcome back, Commander. Ah, though I suppose I should call you \"Master\" under the new directive? Yes, your heart rate spiked by 10.57% when I said that. Looks like the test was a success.",
+    "tag": [
+      "dynamic+",
+      "bg"
+    ],
+    "illustrator": -1,
+    "illustrator2": -1,
+    "voice_actor": 423,
+    "voice_actor2": -1,
+    "bgm": null,
+    "background": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/background/313.png",
+    "background2": null,
+    "painting": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/skin/102332/painting.png",
+    "painting_n": null,
+    "banner": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/skin/102332/banner.png",
+    "chibi": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/skin/102332/chibi.png",
+    "icon": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/skin/102332/icon.png",
+    "qicon": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/skin/102332/qicon.png",
+    "shipyard": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/skin/102332/shipyard.png"
+  },
+  {
     "id": 102340,
     "gid": 10234,
     "name": "Santa Fe",
@@ -46217,6 +46242,58 @@
     "shipyard": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/skin/805032/shipyard.png"
   },
   {
+    "id": 805033,
+    "gid": 80503,
+    "name": "Hands Bound, Fantasy Unbound",
+    "type": "Bunny Girl",
+    "desc": "The Sacrament bound, a servant awaiting liberation... Battleship Alsace begs for freedom. C-Commander, please extend a helping hand! Aah...♡",
+    "tag": [
+      "change",
+      "live2d",
+      "bg"
+    ],
+    "illustrator": -1,
+    "illustrator2": -1,
+    "voice_actor": 405,
+    "voice_actor2": -1,
+    "bgm": null,
+    "background": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/background/663.png",
+    "background2": null,
+    "painting": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/skin/805033/painting.png",
+    "painting_n": null,
+    "banner": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/skin/805033/banner.png",
+    "chibi": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/skin/805033/chibi.png",
+    "icon": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/skin/805033/icon.png",
+    "qicon": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/skin/805033/qicon.png",
+    "shipyard": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/skin/805033/shipyard.png"
+  },
+  {
+    "id": 805034,
+    "gid": 80503,
+    "name": "Hands Bound, Fantasy Unbound",
+    "type": "Bunny Girl",
+    "desc": "My sensors' sensitivity is maxed out... Emergency cooling protocol has been initiated to protect my emotion module from sustained overload... Haah...",
+    "tag": [
+      "change",
+      "dynamic",
+      "bg"
+    ],
+    "illustrator": -1,
+    "illustrator2": -1,
+    "voice_actor": 405,
+    "voice_actor2": -1,
+    "bgm": null,
+    "background": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/background/663.png",
+    "background2": null,
+    "painting": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/skin/805034/painting.png",
+    "painting_n": null,
+    "banner": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/skin/805034/banner.png",
+    "chibi": null,
+    "icon": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/skin/805034/icon.png",
+    "qicon": null,
+    "shipyard": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/skin/805034/shipyard.png"
+  },
+  {
     "id": 805040,
     "gid": 80504,
     "name": "Normandie",
@@ -66335,6 +66412,31 @@
     "shipyard": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/skin/899050/shipyard.png"
   },
   {
+    "id": 899051,
+    "gid": 89905,
+    "name": "Somebunny's Secret Spot",
+    "type": "Bunny Girl",
+    "desc": "Commander? How did you find this spot? It's supposed to be my secret base, but if you want to relax between work, you're welcome to come over.",
+    "tag": [
+      "dynamic",
+      "bg"
+    ],
+    "illustrator": -1,
+    "illustrator2": -1,
+    "voice_actor": 514,
+    "voice_actor2": -1,
+    "bgm": null,
+    "background": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/background/193.png",
+    "background2": null,
+    "painting": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/skin/899051/painting.png",
+    "painting_n": null,
+    "banner": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/skin/899051/banner.png",
+    "chibi": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/skin/899051/chibi.png",
+    "icon": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/skin/899051/icon.png",
+    "qicon": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/skin/899051/qicon.png",
+    "shipyard": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/skin/899051/shipyard.png"
+  },
+  {
     "id": 199040,
     "gid": 19904,
     "name": "Kearsarge",
@@ -67046,6 +67148,31 @@
     "shipyard": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/skin/399080/shipyard.png"
   },
   {
+    "id": 399081,
+    "gid": 39908,
+    "name": "A Toast Under the Dancing Shadows",
+    "type": "Bunny Girl",
+    "desc": "Such a cold and dank daytime place makes for a perfect meditation spot. Though now it's more than warmed up thanks to me... Heheh, why don't you come in and feel for yourself?",
+    "tag": [
+      "dynamic",
+      "bg"
+    ],
+    "illustrator": 1,
+    "illustrator2": -1,
+    "voice_actor": 513,
+    "voice_actor2": -1,
+    "bgm": null,
+    "background": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/background/608.png",
+    "background2": null,
+    "painting": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/skin/399081/painting.png",
+    "painting_n": null,
+    "banner": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/skin/399081/banner.png",
+    "chibi": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/skin/399081/chibi.png",
+    "icon": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/skin/399081/icon.png",
+    "qicon": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/skin/399081/qicon.png",
+    "shipyard": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/skin/399081/shipyard.png"
+  },
+  {
     "id": 499110,
     "gid": 49911,
     "name": "Max Immelmann",
@@ -67066,6 +67193,31 @@
     "icon": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/skin/499110/icon.png",
     "qicon": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/skin/499110/qicon.png",
     "shipyard": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/skin/499110/shipyard.png"
+  },
+  {
+    "id": 499111,
+    "gid": 49911,
+    "name": "Treasure-Guarding Dragon",
+    "type": "Bunny Girl",
+    "desc": "Tonight, I, Max Immelmann, shall personally guard the Dragon's Vault. If you seek the treasure hidden within, you'll have to prove your prowess to me, Dragonspeaker♪",
+    "tag": [
+      "l2d+",
+      "bg"
+    ],
+    "illustrator": 1,
+    "illustrator2": -1,
+    "voice_actor": 512,
+    "voice_actor2": -1,
+    "bgm": null,
+    "background": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/background/145.png",
+    "background2": null,
+    "painting": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/skin/499111/painting.png",
+    "painting_n": null,
+    "banner": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/skin/499111/banner.png",
+    "chibi": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/skin/499111/chibi.png",
+    "icon": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/skin/499111/icon.png",
+    "qicon": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/skin/499111/qicon.png",
+    "shipyard": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/skin/499111/shipyard.png"
   },
   {
     "id": 1299010,
@@ -67090,6 +67242,31 @@
     "shipyard": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/skin/1299010/shipyard.png"
   },
   {
+    "id": 1299011,
+    "gid": 129901,
+    "name": "Customer Hogger",
+    "type": "Maid",
+    "desc": "Ring-a-ding♪ Welcome, Commander! The ruby has chosen you as today's lucky guest. Now, come closer. I'll show you the special care prepared just for you... Now, shall we begin?",
+    "tag": [
+      "l2d+",
+      "bg"
+    ],
+    "illustrator": 1,
+    "illustrator2": -1,
+    "voice_actor": 315,
+    "voice_actor2": -1,
+    "bgm": null,
+    "background": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/background/663.png",
+    "background2": null,
+    "painting": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/skin/1299011/painting.png",
+    "painting_n": null,
+    "banner": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/skin/1299011/banner.png",
+    "chibi": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/skin/1299011/chibi.png",
+    "icon": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/skin/1299011/icon.png",
+    "qicon": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/skin/1299011/qicon.png",
+    "shipyard": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/skin/1299011/shipyard.png"
+  },
+  {
     "id": 299060,
     "gid": 29906,
     "name": "Duncan",
@@ -67110,5 +67287,57 @@
     "icon": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/skin/299060/icon.png",
     "qicon": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/skin/299060/qicon.png",
     "shipyard": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/skin/299060/shipyard.png"
+  },
+  {
+    "id": 299061,
+    "gid": 29906,
+    "name": "Bunny Spy on the Trail of Secrets",
+    "type": "Bunny Girl",
+    "desc": "The jammer is operational, Commander. Any surrounding bugs will be inactive for the next five minutes, so let us make our next move swiftly... You wish to know where the jammer is hidden? It is... somewhere that bunnies are highly sensitive.",
+    "tag": [
+      "asmr",
+      "dynamic",
+      "bg"
+    ],
+    "illustrator": 1,
+    "illustrator2": -1,
+    "voice_actor": 179,
+    "voice_actor2": -1,
+    "bgm": null,
+    "background": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/background/608.png",
+    "background2": null,
+    "painting": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/skin/299061/painting.png",
+    "painting_n": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/skin/299061/painting_n.png",
+    "banner": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/skin/299061/banner.png",
+    "chibi": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/skin/299061/chibi.png",
+    "icon": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/skin/299061/icon.png",
+    "qicon": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/skin/299061/qicon.png",
+    "shipyard": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/skin/299061/shipyard.png"
+  },
+  {
+    "id": 299062,
+    "gid": 29906,
+    "name": "Bunny Spy on the Trail of Secrets",
+    "type": "Bunny Girl",
+    "desc": "The jammer is operational, Commander. Any surrounding bugs will be inactive for the next five minutes, so let us make our next move swiftly... You wish to know where the jammer is hidden? It is... somewhere that bunnies are highly sensitive.",
+    "tag": [
+      "asmr",
+      "dynamic",
+      "bg"
+    ],
+    "illustrator": 1,
+    "illustrator2": -1,
+    "voice_actor": 179,
+    "voice_actor2": -1,
+    "bgm": null,
+    "background": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/background/608.png",
+    "background2": null,
+    "painting": "https://raw.githubusercontent.com/Fernando2603/AzurLane/main/images/skin/299062/painting.png",
+    "painting_n": null,
+    "banner": null,
+    "chibi": null,
+    "icon": null,
+    "qicon": null,
+    "shipyard": null
   }
 ]
